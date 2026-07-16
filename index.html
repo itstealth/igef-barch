@@ -1,0 +1,3152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indo Global College of Architecture – Top B.Arch College in Chandigarh | NATA</title>
+  <meta name="description"
+    content="Launch your design career at Indo Global College of Architecture. Leading B.Arch college near Chandigarh. CoA approved 5-year Architecture course. Admissions open." />
+  <link rel="icon" type="image/png" href="https://indoglobalcollege.in/architecture-barch-comp/images/favicon.ico" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-W7BCFDX');</script>
+  <!-- End Google Tag Manager -->
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Merriweather:wght@700;900&display=swap"
+    rel="stylesheet" />
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="css/carousel/owl.carousel.min.css" />
+  <link rel="stylesheet" href="css/carousel/owl.theme.default.min.css" />
+  <!-- Validation Engine CSS -->
+  <link rel="stylesheet" href="js/form/validationEngine.jquery.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            igblue: { DEFAULT: '#1B4F9C', dark: '#0f3370', deep: '#091f4a', light: '#3367c0' },
+            igred: { DEFAULT: '#CC1E1E', dark: '#a81818', light: '#e03030' },
+            igold: '#F0B429', red: '#c0281e',
+            'red-dark': '#961f17',
+            'red-deeper': '#7a1710',
+            'red-light': '#e84235',
+            'red-pale': '#fdf0ef',
+            dark: '#1a1a1a',
+            'grey-dark': '#2e2e2e',
+            grey: '#555555',
+            'grey-light': '#888888',
+            border: '#e0e0e0',
+            gold: '#f5a623',
+            'off-white': '#f5f5f5',
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            display: ['Merriweather', 'serif'],
+          },
+          backgroundImage: {
+            'hero-img': "linear-gradient(105deg,rgba(9,31,74,.93) 0%,rgba(15,51,112,.87) 42%,rgba(9,31,74,.65) 100%),url('https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80&auto=format&fit=crop')",
+            'campus-img': "linear-gradient(135deg,rgba(15,51,112,.7) 0%,rgba(9,31,74,.5) 100%),url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900&q=80&auto=format&fit=crop')",
+          },
+          boxShadow: {
+            'form': '0 28px 80px rgba(0,0,0,.32)',
+            'card': '0 8px 32px rgba(27,79,156,.1)',
+            'btn': '0 6px 20px rgba(204,30,30,.38)',
+            'float': '0 6px 24px rgba(204,30,30,.45)',
+          },
+          keyframes: {
+            'pulse-ring': {
+              '0%': { boxShadow: '0 0 0 0 rgba(204,30,30,.55)' },
+              '70%': { boxShadow: '0 0 0 14px rgba(204,30,30,0)' },
+              '100%': { boxShadow: '0 0 0 0 rgba(204,30,30,0)' },
+            },
+            fadeUp: {
+              from: { opacity: '0', transform: 'translateY(22px)' },
+              to: { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+          animation: {
+            'pulse-ring': 'pulse-ring 2s infinite',
+            'fadeUp': 'fadeUp .55s ease both',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Custom utilities not easily doable in Tailwind config */
+    .font-display {
+      font-family: 'Merriweather', serif;
+    }
+
+    .hero-bg {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.6)), url('images/Architecture.png');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .campus-bg {
+      background-image: linear-gradient(135deg, rgba(15, 51, 112, .7) 0%, rgba(9, 31, 74, .5) 100%), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900&q=80&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .placement-bg {
+      background: linear-gradient(135deg, #091f4a 0%, #0f3370 100%);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 80ms;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 160ms;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 240ms;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 320ms;
+    }
+
+    .reveal-delay-5 {
+      transition-delay: 400ms;
+    }
+
+    .reveal-delay-6 {
+      transition-delay: 480ms;
+    }
+
+    /* Custom select arrow */
+    select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%236b7a99' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right .75rem center;
+    }
+
+    /* Nav underline hover */
+    .nav-link {
+      position: relative;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #CC1E1E;
+      transition: width .2s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Mobile menu */
+    #mobile-menu {
+      transition: max-height .3s ease, opacity .3s ease;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+
+    #mobile-menu.open {
+      max-height: 600px;
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body class="font-sans text-igblue-deep bg-white antialiased">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W7BCFDX" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <!-- ═══════════════════════════════════════════
+       NAVBAR Header
+  ═══════════════════════════════════════════ -->
+  <nav class="sticky top-0 z-50 bg-igred border-b-[3px] border-black shadow-md">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="flex items-center justify-between h-auto lg:h-auto py-2">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-4 sm:gap-5 shrink-0">
+          <img src="images/logo_bold.webp" alt="Indo Global Group of Colleges"
+            class="h-12 sm:h-16 w-auto object-contain" />
+          <img src="images/24-Years-Logo.png" alt="24 Years of Excellence" class="h-14 w-full object-contain" />
+          <div class="leading-tight">
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <!-- <ul class="hidden lg:flex items-center gap-6 xl:gap-8">
+          <li><a href="#home"
+              class="nav-link text-sm font-bold uppercase tracking-wide text-white hover:text-igblue transition-colors">Home</a>
+          </li>
+          <li><a href="#about"
+              class="nav-link text-sm font-bold uppercase tracking-wide text-white hover:text-igblue transition-colors">About</a>
+          </li>
+          <li><a href="#courses"
+              class="nav-link text-sm font-bold uppercase tracking-wide text-white hover:text-igblue transition-colors">Courses</a>
+          </li>
+          <li><a href="#placements"
+              class="nav-link text-sm font-bold uppercase tracking-wide text-white hover:text-igblue transition-colors">Placements</a>
+          </li>
+          <li><a href="#testimonials"
+              class="nav-link text-sm font-bold uppercase tracking-wide text-white hover:text-igblue transition-colors">Alumni</a>
+          </li>
+        </ul> -->
+
+        <div class="flex items-center gap-3">
+          <a href="#apply"
+            class="hidden sm:inline-block bg-white hover:bg-white/90 text-igred font-black text-xs uppercase tracking-widest px-5 py-2.5 rounded-md transition-all hover:-translate-y-0.5 shadow-btn">Apply
+            Free →</a>
+          <!-- Hamburger -->
+          <!-- <button id="hamburger" class="lg:hidden p-2 rounded-md text-igblue" aria-label="Open menu">
+            <svg id="ham-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button> -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <!-- <div id="mobile-menu" class="lg:hidden bg-igblue-deep border-t border-white/10">
+      <div class="px-4 py-3 flex flex-col gap-1">
+        <a href="#courses"
+          class="text-white font-bold uppercase tracking-wide text-sm py-2.5 border-b border-white/10 mobile-link">Courses</a>
+        <a href="#about"
+          class="text-white font-bold uppercase tracking-wide text-sm py-2.5 border-b border-white/10 mobile-link">About</a>
+        <a href="#placements"
+          class="text-white font-bold uppercase tracking-wide text-sm py-2.5 border-b border-white/10 mobile-link">Placements</a>
+        <a href="#testimonials"
+          class="text-white font-bold uppercase tracking-wide text-sm py-2.5 mobile-link">Alumni</a>
+        <a href="#apply"
+          class="mt-3 bg-igred text-white font-black text-sm uppercase tracking-widest text-center py-3 rounded-md mobile-link">Apply
+          Free →</a>
+      </div>
+    </div> -->
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section id="hero" class="hero-bg relative min-h-[85vh] flex items-center">
+    <!-- Left Red Bar -->
+    <div class="absolute top-0 left-0 w-1.5 h-full bg-igred z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 w-full py-8 md:py-10 lg:py-12 z-10 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_400px] xl:grid-cols-[1fr_420px] gap-8 lg:gap-10 items-center">
+
+        <!-- LEFT: Hero Content -->
+        <div>
+
+          <!-- Headline -->
+          <h1 class="font-display font-black text-white leading-[1.15] mb-5 text-3xl lg:text-4xl xl:text-5xl">
+            Design the Future.<br />
+            <span class="text-igold">Build Your Legacy.</span><br />
+            <span class="text-[0.6em] font-black text-white uppercase tracking-wide block mt-2">B.Arch Admissions 2026
+              Open</span>
+            <span class="text-[0.45em] font-semibold text-white/80 tracking-wide block mt-1">at Indo Global Group of
+              Colleges, New Chandigarh</span>
+          </h1>
+
+          <!-- Course Pills -->
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span
+              class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 rounded px-2.5 py-1.5 text-[11px] font-bold text-white uppercase tracking-wide"><span
+                class="w-1.5 h-1.5 rounded-full bg-igold shrink-0"></span>B.Arch (5 Years)</span>
+            <span
+              class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 rounded px-2.5 py-1.5 text-[11px] font-bold text-white uppercase tracking-wide"><span
+                class="w-1.5 h-1.5 rounded-full bg-igold shrink-0"></span>Approved by CoA</span>
+            <span
+              class="inline-flex items-center gap-1.5 bg-white/10 border border-white/20 rounded px-2.5 py-1.5 text-[11px] font-bold text-white uppercase tracking-wide"><span
+                class="w-1.5 h-1.5 rounded-full bg-igold shrink-0"></span>NATA / JEE Accepted</span>
+          </div>
+
+          <!-- Stats Row -->
+          <div class="hidden md:grid grid-cols-2 gap-3 max-w-[400px]">
+            <div
+              class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+              <div class="text-2xl sm:text-3xl font-black text-igold">10K+</div>
+              <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+                Alumni</div>
+            </div>
+            <div
+              class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+              <div class="text-2xl sm:text-3xl font-black text-igold">92.5%</div>
+              <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+                Placements</div>
+            </div>
+            <div
+              class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+              <div class="text-2xl sm:text-3xl font-black text-igold">₹40LPA</div>
+              <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+                Highest Package</div>
+            </div>
+            <div
+              class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+              <div class="text-2xl sm:text-3xl font-black text-igold">8700+</div>
+              <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+                Students Placed</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Lead Form -->
+        <div id="apply" class="shadow-form rounded-xl overflow-hidden bg-white w-full max-w-sm mx-auto lg:mx-0">
+          <!-- Form Header -->
+          <div class="bg-igblue px-6 py-4 text-center relative">
+            <div class="absolute bottom-0 left-0 right-0 h-1 bg-igred"></div>
+            <h3 class="text-[17px] font-black text-white uppercase tracking-wide mb-0.5">Enquire Now</h3>
+            <p class="text-white/70 text-[11px] font-medium">Our counsellor will call you within 24 hrs</p>
+          </div>
+
+          <!-- Form Body -->
+          <div class="npf_wgts" data-height="415px" data-w="43a95eede1de9c18c5f7cc23a822c538"></div>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="grid md:hidden grid-cols-2 gap-3 max-w-[400px]">
+          <div
+            class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+            <div class="text-2xl sm:text-3xl font-black text-igold">10K+</div>
+            <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+              Alumni</div>
+          </div>
+          <div
+            class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+            <div class="text-2xl sm:text-3xl font-black text-igold">92.5%</div>
+            <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+              Placements</div>
+          </div>
+          <div
+            class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+            <div class="text-2xl sm:text-3xl font-black text-igold">₹40LPA</div>
+            <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+              Highest Package</div>
+          </div>
+          <div
+            class="border border-white/30 rounded-xl px-3 py-3.5 text-center backdrop-blur-sm hover:bg-white/5 transition-colors flex flex-col justify-center">
+            <div class="text-2xl sm:text-3xl font-black text-igold">8700+</div>
+            <div class="text-[10px] font-bold text-white/80 uppercase tracking-widest mt-1 leading-snug">
+              Students Placed</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════ -->
+  <section id="about" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 xl:gap-20 items-center">
+        <!-- Image Block -->
+        <div class="reveal relative">
+          <img src="images/about-igef.png" alt="About Indo Global Education Foundation"
+            class="rounded-xl h-72 sm:h-96 lg:h-auto w-full object-cover" />
+          <!-- Year Badge -->
+          <div
+            class="absolute -bottom-5 -right-5 w-[88px] h-[88px] bg-igred rounded-full flex flex-col items-center justify-center border-4 border-white shadow-lg">
+            <span class="text-white font-black text-xl leading-none">2003</span>
+            <span class="text-white text-[9px] font-bold uppercase tracking-widest">Est.</span>
+          </div>
+        </div>
+
+        <!-- Text Content -->
+        <div class="reveal reveal-delay-1 mt-6 lg:mt-0">
+          <h2
+            class="font-display font-black text-igblue-deep text-3xl sm:text-4xl lg:text-[2.6rem] uppercase leading-tight mb-3">
+            Top <span class="text-igred">Architecture</span> College in Punjab</h2>
+          <p class="text-slate-500 leading-relaxed text-base mb-7">Ranked among the top Architecture Colleges in North
+            India. At Indo Global College of Architecture, students learn to communicate ideas through drawings and
+            models, working fluidly between digital and analog representations.</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div
+              class="flex items-start gap-3.5 p-4 bg-slate-50 rounded-lg border-l-[3px] border-igblue hover:border-igred hover:bg-white hover:shadow-card transition-all group">
+              <div
+                class="w-10 h-10 bg-igblue group-hover:bg-igred rounded-lg flex items-center justify-center text-xl shrink-0 transition-colors">
+                🏢</div>
+              <div>
+                <h4 class="text-xs font-extrabold text-igblue-deep uppercase tracking-wide mb-1">5-Year Professional
+                  Degree
+                </h4>
+                <p class="text-xs text-slate-500 leading-relaxed">A rigorous, full-time B.Arch program approved by the
+                  Council of Architecture (CoA).</p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-3.5 p-4 bg-slate-50 rounded-lg border-l-[3px] border-igblue hover:border-igred hover:bg-white hover:shadow-card transition-all group">
+              <div
+                class="w-10 h-10 bg-igblue group-hover:bg-igred rounded-lg flex items-center justify-center text-xl shrink-0 transition-colors">
+                📐</div>
+              <div>
+                <h4 class="text-xs font-extrabold text-igblue-deep uppercase tracking-wide mb-1">Practical Learning
+                </h4>
+                <p class="text-xs text-slate-500 leading-relaxed">Gain hands-on experience through site visits,
+                  workshops, and comprehensive design studios.</p>
+              </div>
+            </div>
+            <div
+              class="flex items-start gap-3.5 p-4 bg-slate-50 rounded-lg border-l-[3px] border-igblue hover:border-igred hover:bg-white hover:shadow-card transition-all group">
+              <div
+                class="w-10 h-10 bg-igblue group-hover:bg-igred rounded-lg flex items-center justify-center text-xl shrink-0 transition-colors">
+                👨‍🏫</div>
+              <div>
+                <h4 class="text-xs font-extrabold text-igblue-deep uppercase tracking-wide mb-1">Expert Faculties
+                </h4>
+                <p class="text-xs text-slate-500 leading-relaxed">Learn from practicing architects and experienced
+                  professionals dedicated to nurturing your career.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <style>
+    :root {
+      --red: #c0281e;
+      --red-dark: #961f17;
+      --red-deeper: #7a1710;
+      --red-light: #e84235;
+      --red-pale: #fdf0ef;
+      --white: #ffffff;
+      --off-white: #f5f5f5;
+      --dark: #1a1a1a;
+      --grey-dark: #2e2e2e;
+      --grey: #555555;
+      --grey-light: #888888;
+      --border: #e0e0e0;
+      --gold-accent: #f5a623;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .section {
+      padding: 72px 60px;
+    }
+
+    .section.bg-light {
+      background: var(--off-white);
+    }
+
+    .section.bg-red {
+      background: linear-gradient(135deg, var(--red-deeper), var(--red));
+    }
+
+    .sec-label {
+      display: inline-block;
+      background: var(--red-pale);
+      color: var(--red);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 2px;
+      margin-bottom: 10px;
+    }
+
+    .sec-label.on-dark {
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .sec-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(1.6rem, 2.5vw, 2.4rem);
+      font-weight: 900;
+      color: var(--dark);
+      text-transform: uppercase;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .sec-title.on-dark {
+      color: var(--white);
+    }
+
+    .sec-title .red {
+      color: var(--red);
+    }
+
+    .sec-title .gold {
+      color: var(--gold-accent);
+    }
+
+    .sec-sub {
+      color: var(--grey);
+      font-size: 15px;
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    .sec-sub.on-dark {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .sec-divider {
+      width: 50px;
+      height: 3px;
+      background: var(--red);
+      margin: 14px 0 0;
+    }
+
+    .sec-divider.gold {
+      background: var(--gold-accent);
+    }
+
+    @media (max-width: 960px) {
+      .section {
+        padding: 56px 28px;
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-up {
+      opacity: 0;
+    }
+
+    .fade-up.visible {
+      animation: fadeUp 0.55s ease both;
+    }
+
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 16px;
+      margin-top: 44px;
+    }
+
+    @media (min-width: 640px) {
+      .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .courses-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .course-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 4px;
+      padding: 22px 20px;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+
+    .course-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--red);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s;
+    }
+
+    .course-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 36px rgba(192, 40, 30, 0.12);
+      border-color: var(--red);
+    }
+
+    .course-card:hover::after {
+      transform: scaleX(1);
+    }
+
+    .course-icon {
+      width: 46px;
+      height: 46px;
+      background: var(--red-pale);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 14px;
+    }
+
+    .course-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--dark);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .course-meta {
+      color: var(--grey);
+      font-size: 12px;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .course-badge {
+      display: inline-block;
+      background: var(--red);
+      color: white;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 2px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .course-arrow {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      color: var(--red);
+      font-size: 18px;
+      opacity: 0;
+      transform: translateX(-4px);
+      transition: all 0.2s;
+    }
+
+    .course-card:hover .course-arrow {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  </style>
+
+  <!-- accreditation -->
+  <style>
+    .aff2-wrap {
+      background: #f5f5f5;
+      padding: 60px 40px;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .aff2-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .aff2-header h2 {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #CC1E1E;
+      margin: 0 0 12px;
+    }
+
+    .aff2-header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #1B4F9C;
+      margin: 0 0 14px;
+      line-height: 1.2;
+    }
+
+    .aff2-rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .aff2-rule-line {
+      width: 60px;
+      height: 1.5px;
+      background: #e0e0e0;
+    }
+
+    .aff2-rule-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #CC1E1E;
+    }
+
+    .aff2-grid {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      flex-wrap: wrap;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fff;
+      max-width: 860px;
+      margin: 0 auto;
+      box-shadow: 0 4px 32px rgba(27, 79, 156, 0.08);
+    }
+
+    .aff2-card {
+      flex: 1;
+      min-width: 220px;
+      padding: 40px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      border-right: 1.5px solid #e0e0e0;
+      background: #fff;
+      transition: background 0.2s;
+      position: relative;
+    }
+
+    .aff2-card:last-child {
+      border-right: none;
+    }
+
+    .aff2-card:hover {
+      background: #f8faff;
+    }
+
+    .aff2-card:hover .aff2-top-bar {
+      background: #CC1E1E;
+    }
+
+    .aff2-top-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: #1B4F9C;
+      transition: background 0.2s;
+    }
+
+    .aff2-logo-box {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: #fff;
+      border: 1.5px solid #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .aff2-logo-box img {
+      width: 130px;
+      height: 130px;
+      object-fit: contain;
+    }
+
+    .aff2-ca-text {
+      font-family: Georgia, serif;
+      font-size: 48px;
+      font-weight: 900;
+      color: #111;
+      letter-spacing: -4px;
+      line-height: 1;
+    }
+
+    .aff2-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a1a1a;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .aff2-type {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #1B4F9C;
+      background: #eef3fc;
+      border-radius: 20px;
+      padding: 4px 14px;
+    }
+
+    .aff2-loc {
+      font-size: 12px;
+      color: #888;
+      text-align: center;
+    }
+
+    .aff2-footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 12px;
+      color: #888;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .aff2-footer-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #CC1E1E;
+      display: inline-block;
+    }
+  </style>
+
+  <div class="aff2-wrap">
+    <div class="aff2-header">
+      <h2>Accreditations & Affiliations</h2>
+      <h1>Affiliated With</h1>
+      <div class="aff2-rule">
+        <div class="aff2-rule-line"></div>
+        <div class="aff2-rule-dot"></div>
+        <div class="aff2-rule-line"></div>
+      </div>
+    </div>
+
+    <div class="aff2-grid">
+
+      <!-- PTU -->
+      <div class="aff2-card">
+        <div class="aff2-top-bar"></div>
+        <div class="aff2-logo-box">
+          <img src="images_webp/logo1 (3).webp"
+            onerror="this.src=''; this.parentNode.innerHTML='<span style=\'font-size:13px;font-weight:700;color:#1B4F9C;text-align:center;line-height:1.3;\'>PTU</span>'"
+            alt="PTU" />
+        </div>
+        <div class="aff2-name">I.K. Gujral Punjab Technical University</div>
+      </div>
+
+      <!-- Council of Architecture -->
+      <div class="aff2-card">
+        <div class="aff2-top-bar"></div>
+        <div class="aff2-logo-box">
+          <img src="images_webp/logo4.webp"
+            onerror="this.src=''; this.parentNode.innerHTML='<span class=\'aff2-ca-text\'>ca</span>'"
+            alt="Council of Architecture" />
+        </div>
+        <div class="aff2-name">Council of Architecture</div>
+      </div>
+
+      <!-- AICTE -->
+      <div class="aff2-card">
+        <div class="aff2-top-bar"></div>
+        <div class="aff2-logo-box">
+          <img src="images_webp/logo3 (1).webp"
+            onerror="this.src=''; this.parentNode.innerHTML='<span style=\'font-size:13px;font-weight:700;color:#c47a00;text-align:center;line-height:1.3;\'>AICTE</span>'"
+            alt="AICTE" />
+        </div>
+        <div class="aff2-name">All India Council for Technical Education</div>
+      </div>
+
+    </div>
+
+    <div class="aff2-footer">
+      <span class="aff2-footer-dot"></span>
+      Credentials recognized & maintained by India's premier governing bodies
+      <span class="aff2-footer-dot"></span>
+    </div>
+  </div>
+
+  <section class="section bg-light">
+    <!-- Section Header -->
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
+      <div class="reveal">
+        <span
+          class="inline-block bg-igblue/8 text-igblue text-[11px] font-extrabold uppercase tracking-[.1em] px-3.5 py-1.5 rounded border-l-[3px] border-igred mb-3">Program
+          Structure</span>
+        <h2 class="font-display font-black text-igblue-deep text-3xl sm:text-4xl uppercase leading-tight">B.Arch <span
+            class="text-igred">Curriculum Highlights</span>
+        </h2>
+      </div>
+      <a href="#apply"
+        class="reveal reveal-delay-1 self-start sm:self-auto bg-igred hover:bg-igred-dark text-white font-black text-xs uppercase tracking-widest px-6 py-3 rounded-md transition-all hover:-translate-y-0.5 shadow-btn whitespace-nowrap">Apply
+        Now →</a>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card reveal" onclick="document.querySelector('#apply').scrollIntoView({ behavior: 'smooth' })">
+        <span class="course-arrow">→</span>
+        <div class="flex items-center gap-3 mb-3">
+          <div class="course-icon !mb-0 shrink-0">🏛️</div>
+          <div class="course-name !mb-0 leading-tight">Core Curriculum</div>
+        </div>
+        <div class="course-meta">A strong 3-year foundational program covering basics of architecture.</div>
+        <span class="course-badge">Years 1 - 3</span>
+      </div>
+      <div class="course-card reveal" onclick="document.querySelector('#apply').scrollIntoView({ behavior: 'smooth' })">
+        <span class="course-arrow">→</span>
+        <div class="flex items-center gap-3 mb-3">
+          <div class="course-icon !mb-0 shrink-0">✏️</div>
+          <div class="course-name !mb-0 leading-tight">Design & Representation</div>
+        </div>
+        <div class="course-meta">Communicate ideas through drawings and fluidly work with models.</div>
+        <span class="course-badge">Analog & Digital</span>
+      </div>
+      <div class="course-card reveal" onclick="document.querySelector('#apply').scrollIntoView({ behavior: 'smooth' })">
+        <span class="course-arrow">→</span>
+        <div class="flex items-center gap-3 mb-3">
+          <div class="course-icon !mb-0 shrink-0">🏗️</div>
+          <div class="course-name !mb-0 leading-tight">Speculative Design</div>
+        </div>
+        <div class="course-meta">Final four semesters focusing on intellectually speculative studies.</div>
+        <span class="course-badge">Years 4 - 5</span>
+      </div>
+      <div class="course-card reveal" onclick="document.querySelector('#apply').scrollIntoView({ behavior: 'smooth' })">
+        <span class="course-arrow">→</span>
+        <div class="flex items-center gap-3 mb-3">
+          <div class="course-icon !mb-0 shrink-0">💼</div>
+          <div class="course-name !mb-0 leading-tight">Cross-Disciplinary</div>
+        </div>
+        <div class="course-meta">Work across disciplines for a rigorous and holistic learning approach.</div>
+        <span class="course-badge">Industry Standard</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ELIGIBILITY CRITERIA
+  ═══════════════════════════════════════════ -->
+  <section class="section-pad bg-white px-5 sm:px-16 py-[40px] md:py-[60px]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-10">
+        <div
+          class="inline-block bg-red-pale text-red font-mont font-extrabold text-[10px] tracking-[2px] uppercase px-3 py-1 rounded-sm mb-2">
+          Admission Requirements</div>
+        <h2 class="font-mont font-black uppercase text-dark leading-[1.15] mb-2"
+          style="font-size:clamp(1.5rem,2.5vw,2.2rem);">Eligibility <span class="text-red">Criteria</span>
+        </h2>
+        <div class="w-[50px] h-[3px] bg-red mb-2 mx-auto"></div>
+        <p class="text-grey text-[14px] max-w-[560px] mx-auto leading-snug mt-2">Review the academic and aptitude test
+          requirements for admission into the B.Arch program at IGC.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-[1000px] mx-auto">
+
+        <!-- Eligibility 1 -->
+        <div
+          class="group relative bg-white border-[1.5px] border-border rounded-xl p-6 md:p-8 hover:border-red transition-all duration-300 hover:shadow-[0_8px_30px_rgba(220,38,38,0.1)] reveal z-10 overflow-hidden">
+          <div
+            class="absolute top-0 right-0 w-24 h-24 bg-red-pale/50 rounded-bl-full -z-10 group-hover:scale-110 transition-transform duration-500">
+          </div>
+          <div
+            class="w-12 h-12 bg-red text-white rounded-xl flex items-center justify-center text-[24px] mb-4 shadow-lg shadow-red/30 group-hover:-translate-y-1 transition-transform duration-300">
+            🎓</div>
+          <h3 class="font-mont font-black text-dark text-xl mb-1">Academic Qualification</h3>
+          <div class="inline-block bg-gray-100 text-dark font-bold text-xs px-2.5 py-1 rounded-md mb-4">10+2 with PCM or
+            10+3 Diploma
+          </div>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <svg class="w-4 h-4 text-red mr-2.5 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-[13px] md:text-[14px] leading-snug text-grey">Passed <strong>10+2 examination</strong>
+                with Physics, Chemistry, and Mathematics.</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-4 h-4 text-red mr-2.5 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-[13px] md:text-[14px] leading-snug text-grey">Minimum <strong>50% aggregate
+                  marks</strong> in Physics, Chemistry, and Mathematics, AND minimum <strong>50% marks in
+                  aggregate</strong> of the 10+2 level examination.</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-4 h-4 text-red mr-2.5 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-[13px] md:text-[14px] leading-snug text-grey"><strong>OR</strong> Passed <strong>10+3
+                  diploma</strong> examination with Mathematics as compulsory subject with at least <strong>50% marks in
+                  aggregate</strong>.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Eligibility 2 -->
+        <div
+          class="group relative bg-white border-[1.5px] border-border rounded-xl p-6 md:p-8 hover:border-red transition-all duration-300 hover:shadow-[0_8px_30px_rgba(220,38,38,0.1)] reveal reveal-delay-1 z-10 overflow-hidden">
+          <div
+            class="absolute top-0 right-0 w-24 h-24 bg-red-pale/50 rounded-bl-full -z-10 group-hover:scale-110 transition-transform duration-500">
+          </div>
+          <div
+            class="w-12 h-12 bg-red text-white rounded-xl flex items-center justify-center text-[24px] mb-4 shadow-lg shadow-red/30 group-hover:-translate-y-1 transition-transform duration-300">
+            📝</div>
+          <h3 class="font-mont font-black text-dark text-xl mb-1">Aptitude Test</h3>
+          <div class="inline-block bg-gray-100 text-dark font-bold text-xs px-2.5 py-1 rounded-md mb-4">NATA</div>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <svg class="w-4 h-4 text-red mr-2.5 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-[13px] md:text-[14px] leading-snug text-grey"><strong>CoA Mandated
+                  Requirement</strong></span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-4 h-4 text-red mr-2.5 mt-1 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-[13px] md:text-[14px] leading-snug text-grey">Must clear the <strong>National Aptitude
+                  Test in Architecture (NATA)</strong> conducted by COA or some competent authority.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PLACEMENTS
+  ═══════════════════════════════════════════ -->
+  <section id="placements" class="placement-bg relative overflow-hidden pt-16 pb-10">
+    <!-- Decorative circles -->
+    <div class="absolute -top-20 -right-20 w-72 h-72 bg-igred/6 rounded-full pointer-events-none"></div>
+    <div class="absolute -bottom-16 -left-16 w-56 h-56 bg-white/3 rounded-full pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 relative z-10">
+      <!-- Header -->
+      <div class="text-center mb-12 reveal">
+        <span
+          class="inline-block bg-white/10 text-white text-[11px] font-extrabold uppercase tracking-[.1em] px-3.5 py-1.5 rounded border-l-[3px] border-igold mb-4">Career
+          Opportunities</span>
+        <h2 class="font-display font-black text-white text-3xl sm:text-4xl lg:text-5xl uppercase leading-tight">Careers
+          That <span class="text-igold">Speak for Themselves</span></h2>
+        <p class="text-white/55 text-base mt-3 max-w-xl mx-auto">4,200+ students placed in national & international
+          companies. Ranked #3 in Punjab by PTU.</p>
+      </div>
+
+      <!-- Metrics Grid -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+        <div
+          class="reveal bg-white/6 border border-white/12 rounded-xl p-6 text-center hover:bg-white/10 hover:border-igold transition-all">
+          <div class="font-display font-black text-igold text-4xl sm:text-5xl leading-none mb-2">92.5%</div>
+          <div class="text-white/60 text-xs font-bold uppercase tracking-wide leading-tight">Overall Placement<br />Rate
+            2023-24</div>
+        </div>
+        <div
+          class="reveal reveal-delay-1 bg-white/6 border border-white/12 rounded-xl p-6 text-center hover:bg-white/10 hover:border-igold transition-all">
+          <div class="font-display font-black text-igold text-4xl sm:text-5xl leading-none mb-2">₹40L</div>
+          <div class="text-white/60 text-xs font-bold uppercase tracking-wide leading-tight">Highest
+            Package<br />Offered</div>
+        </div>
+        <div
+          class="reveal reveal-delay-2 bg-white/6 border border-white/12 rounded-xl p-6 text-center hover:bg-white/10 hover:border-igold transition-all">
+          <div class="font-display font-black text-igold text-4xl sm:text-5xl leading-none mb-2">4,200+</div>
+          <div class="text-white/60 text-xs font-bold uppercase tracking-wide leading-tight">Students Placed<br />Since
+            Inception</div>
+        </div>
+        <div
+          class="reveal reveal-delay-3 bg-white/6 border border-white/12 rounded-xl p-6 text-center hover:bg-white/10 hover:border-igold transition-all">
+          <div class="font-display font-black text-igold text-4xl sm:text-5xl leading-none mb-2">#3</div>
+          <div class="text-white/60 text-xs font-bold uppercase tracking-wide leading-tight">Placement Rank<br />In
+            Punjab · PTU</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Placements Section -->
+  <section style="background: linear-gradient(160deg, #e7a2a2 0%, #eef2fb 60%, #f5f5f5 100%);"
+    class="relative py-20 px-4 overflow-hidden bg-white">
+    <!-- Background Elements -->
+    <div class="absolute inset-0 bg-pattern"></div>
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-red-pale rounded-full blur-[80px] -z-10 opacity-60">
+    </div>
+    <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-blue-50/50 rounded-full blur-[80px] -z-10"></div>
+
+    <div class="relative max-w-7xl mx-auto z-10">
+      <!-- Section Header -->
+      <div class="text-center mb-16 space-y-4">
+        <div
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-red-pale border border-red-light text-igred text-sm font-bold tracking-wide uppercase mb-4">
+          <span class="w-2 h-2 rounded-full bg-igred animate-pulse"></span>
+          Success Stories
+        </div>
+        <h2 class="text-4xl md:text-5xl lg:text-[54px] font-black text-igblue-deep font-display leading-tight">
+          Career <span class="text-igred">Opportunities</span>
+        </h2>
+        <div class="w-16 h-1.5 bg-igold mx-auto rounded-full mt-2 mb-4"></div>
+        <p class="text-grey text-lg max-w-2xl mx-auto leading-relaxed mt-4">
+          We are proud to announce that our students have secured positions at
+          <span class="text-igblue font-bold">world-class architectural firms & companies</span> with exceptional
+          packages.
+        </p>
+      </div>
+
+      <!-- Placement Cards Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 xl:gap-8">
+
+        <!-- Card 1: Cerner -->
+        <div class="group relative animate-float">
+          <div
+            class="relative light-card rounded-2xl p-6 h-full card-hover shadow-card-light group-hover:shadow-card-hover bg-white flex flex-col items-center">
+            <div class="absolute -top-3">
+              <span
+                class="px-4 py-1 bg-igred text-white text-[11px] font-black uppercase tracking-widest rounded shadow-md border border-red-dark">
+                TOP PACKAGE
+              </span>
+            </div>
+
+            <div
+              class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
+              <img src="images/cerner.svg" alt="Cerner" class="max-h-full max-w-[80%] object-contain" />
+            </div>
+
+            <div class="text-center space-y-4 w-full">
+              <h3 class="text-[17px] font-bold text-dark mb-1">Gurpreet Randhawa</h3>
+              <div class="bg-red-pale py-3 px-4 rounded-lg">
+                <div class="text-2xl font-black text-igred">₹40 LPA</div>
+              </div>
+
+              <div
+                class="flex items-center justify-center gap-2 text-grey text-sm pt-4 border-t border-slate-100 w-full font-medium">
+                <svg class="w-[18px] h-[18px] text-igold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                  </path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                Bengaluru
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Amazon -->
+        <div class="group relative animate-float-delayed">
+          <div
+            class="relative light-card rounded-2xl p-6 h-full card-hover shadow-card-light group-hover:shadow-card-hover bg-white flex flex-col items-center">
+            <div
+              class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
+              <img src="images/amazon-logo.webp" alt="Amazon" class="max-h-full max-w-[80%] object-contain" />
+            </div>
+
+            <div class="text-center space-y-4 w-full">
+              <h3 class="text-[17px] font-bold text-dark mb-1">Abhishek Kaushal</h3>
+              <div class="bg-slate-50 py-3 px-4 rounded-lg border border-slate-100">
+                <div class="text-2xl font-black text-igblue">₹30 LPA</div>
+              </div>
+
+              <div
+                class="flex items-center justify-center gap-2 text-grey text-sm pt-4 border-t border-slate-100 w-full font-medium">
+                <svg class="w-[18px] h-[18px] text-igold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                  </path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                Bengaluru
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Trantor -->
+        <div class="group relative animate-float">
+          <div
+            class="relative light-card rounded-2xl p-6 h-full card-hover shadow-card-light group-hover:shadow-card-hover bg-white flex flex-col items-center">
+            <div
+              class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
+              <img src="images/trantor.webp" alt="Trantor" class="max-h-full max-w-full object-contain" />
+            </div>
+
+            <div class="text-center space-y-4 w-full">
+              <h3 class="text-[17px] font-bold text-dark mb-1">Raj Kumar</h3>
+              <div class="bg-slate-50 py-3 px-4 rounded-lg border border-slate-100">
+                <div class="text-2xl font-black text-igblue">₹20 LPA</div>
+              </div>
+
+              <div
+                class="flex items-center justify-center gap-2 text-grey text-sm pt-4 border-t border-slate-100 w-full font-medium">
+                <svg class="w-[18px] h-[18px] text-igold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                  </path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                Chandigarh
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Cerebry -->
+        <div class="group relative animate-float-delayed">
+          <div
+            class="relative light-card rounded-2xl p-6 h-full card-hover shadow-card-light group-hover:shadow-card-hover bg-white flex flex-col items-center">
+            <div
+              class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
+              <img src="images/cerebry.svg" alt="Cerebry" class="max-h-full max-w-[80%] object-contain" />
+            </div>
+
+            <div class="text-center space-y-4 w-full">
+              <h3 class="text-[17px] font-bold text-dark mb-1">Abhishek Jha</h3>
+              <div class="bg-slate-50 py-3 px-4 rounded-lg border border-slate-100">
+                <div class="text-2xl font-black text-igblue">₹18 LPA</div>
+              </div>
+
+              <div
+                class="flex items-center justify-center gap-2 text-grey text-sm pt-4 border-t border-slate-100 w-full font-medium">
+                <svg class="w-[18px] h-[18px] text-igold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                  </path>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+                Chandigarh
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .font-display {
+      font-family: 'Merriweather', serif;
+    }
+
+    .light-card {
+      background: #ffffff;
+      border: 1.5px solid #e0e0e0;
+    }
+
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-6px);
+      border-color: #CC1E1E;
+      /* igred */
+    }
+
+    .bg-pattern {
+      background-image:
+        radial-gradient(#1B4F9C 0.5px, transparent 0.5px),
+        radial-gradient(#1B4F9C 0.5px, #fdfdfd 0.5px);
+      background-size: 20px 20px;
+      background-position: 0 0, 10px 10px;
+      opacity: 0.03;
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    .animate-float {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .animate-float-delayed {
+      animation: float 3s ease-in-out infinite;
+      animation-delay: 1.5s;
+    }
+  </style>
+
+  <section class="recruiters-section overflow-h py-16 !pb-12 sm:py-20 position-relative">
+    <div class="container">
+      <div class="mb-8 wow fadeInUp" data-wow-delay="0ms">
+        <h2 class="font-display font-black text-igblue-deep text-3xl sm:text-4xl uppercase leading-tight text-center">
+          <span class="text-igred">Our</span> Recruiters
+        </h2>
+      </div>
+      <!-- placement section -->
+      <div class="lm-container">
+        <!-- <h1 class="lm-heading">Our Recruiters</h1> -->
+
+        <div class="lm-marquee-section">
+          <!-- First Row: LTR -->
+          <div class="lm-marquee-container">
+            <div class="lm-marquee lm-marquee-ltr" id="lm-marquee-row1">
+              <!-- Logos will be duplicated by JavaScript -->
+            </div>
+          </div>
+
+          <!-- Second Row: RTL -->
+          <div class="lm-marquee-container">
+            <div class="lm-marquee lm-marquee-rtl" id="lm-marquee-row2">
+              <!-- Logos will be duplicated by JavaScript -->
+            </div>
+          </div>
+
+          <!-- Third Row: LTR -->
+          <div class="lm-marquee-container">
+            <div class="lm-marquee lm-marquee-ltr" id="lm-marquee-row3">
+              <!-- Logos will be duplicated by JavaScript -->
+            </div>
+          </div>
+          <div class="lm-marquee-container">
+            <div class="lm-marquee lm-marquee-rtl" id="lm-marquee-row4">
+              <!-- Logos will be duplicated by JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- placment section end -->
+    </div>
+  </section>
+
+  <style>
+    .recruiters-section .recruiters-item .recruiters-logo {
+      position: relative;
+      padding: 0.5rem 8px;
+      width: 100%;
+      display: block;
+      overflow: hidden;
+      -ms-transition: all .4s ease-in-out;
+      -moz-transition: all .4s ease-in-out;
+      -webkit-transition: all .4s ease-in-out;
+      -o-transition: all .4s ease-in-out;
+      transition: all .4s ease-in-out;
+      text-align: center;
+      border-right: 1px solid rgba(0, 0, 0, 0.1);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .recruiters-section .recruiters-item:nth-child(5n) .recruiters-logo {
+      border-right: 0px solid var(--bg-yellow);
+    }
+
+    .recruiters-section .recruiters-item .recruiters-logo:last-child {
+      border-bottom: 0px solid var(--bg-yellow);
+    }
+
+    .recruiters-section .recruiters-btn_sec:after {
+      position: absolute;
+      width: 2px;
+      height: 100%;
+      content: "";
+      background-color: #FFF;
+      right: 0;
+      z-index: 1;
+      top: 0;
+    }
+
+    * recruiters section marquee start */ .lm-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .lm-heading {
+      text-align: center;
+      color: #e74c3c;
+      margin-bottom: 50px;
+      font-size: 2.5rem;
+      font-weight: 600;
+    }
+
+    .lm-marquee-section {
+      margin-bottom: 40px;
+    }
+
+    .lm-marquee-container {
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 30px;
+    }
+
+    /* Edge blur gradients */
+    .lm-marquee-container::before,
+    .lm-marquee-container::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      width: 100px;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .lm-marquee-container::before {
+      left: 0;
+      background: linear-gradient(to right, #fff 20%, rgba(255, 255, 255, 0));
+    }
+
+    .lm-marquee-container::after {
+      right: 0;
+      background: linear-gradient(to left, #fff 20%, rgba(255, 255, 255, 0));
+    }
+
+    .lm-marquee {
+      display: flex;
+      width: max-content;
+      animation-duration: 30s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      position: relative;
+    }
+
+    .lm-marquee-ltr {
+      animation-name: lm-scroll-ltr;
+    }
+
+    .lm-marquee-rtl {
+      animation-name: lm-scroll-rtl;
+    }
+
+    .lm-logo-card {
+      flex: 0 0 auto;
+      width: 200px;
+      height: 100px;
+      margin: 5px 15px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .lm-logo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .lm-logo-image {
+      max-width: 100%;
+      max-height: 70px;
+      object-fit: contain;
+    }
+
+    @keyframes lm-scroll-ltr {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes lm-scroll-rtl {
+      0% {
+        transform: translateX(-50%);
+      }
+
+      100% {
+        transform: translateX(0);
+      }
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .lm-logo-card {
+        width: 150px;
+        height: 80px;
+        margin: 0 10px;
+      }
+
+      .lm-logo-image {
+        max-height: 50px;
+      }
+
+      .lm-marquee-container::before,
+      .lm-marquee-container::after {
+        width: 60px;
+      }
+    }
+
+    /* recruiters section  marquee end */
+  </style>
+
+  <!-- marquee start -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Add intersection observer for animation on scroll
+      const caObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('ca-animate');
+            caObserver.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+
+      // Observe achievement cards
+      document.querySelectorAll('.ca-achievement-card').forEach(card => {
+        caObserver.observe(card);
+      });
+
+      // Add hover sound effect
+      const caCards = document.querySelectorAll('.ca-achievement-card');
+      caCards.forEach(card => {
+        card.addEventListener('mouseenter', function () {
+          // Create subtle hover effect
+          this.style.transition = 'all 0.3s ease';
+
+          // Add 3D tilt effect on mousemove
+          card.addEventListener('mousemove', caHandleTilt);
+        });
+
+        card.addEventListener('mouseleave', function () {
+          // Reset card position
+          this.style.transform = 'translateY(0)';
+          card.removeEventListener('mousemove', caHandleTilt);
+        });
+
+        // Add click interaction
+        card.addEventListener('click', function () {
+          this.classList.add('ca-clicked');
+          setTimeout(() => {
+            this.classList.remove('ca-clicked');
+          }, 500);
+
+          // Create and animate particles
+          caCreateParticles(this);
+        });
+      });
+
+      function caHandleTilt(e) {
+        const card = this;
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const deltaX = (x - centerX) / centerX;
+        const deltaY = (y - centerY) / centerY;
+
+        card.style.transform = `translateY(-10px) rotateX(${deltaY * -5}deg) rotateY(${deltaX * 5}deg)`;
+      }
+
+      function caCreateParticles(element) {
+        const rect = element.getBoundingClientRect();
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+
+        for (let i = 0; i < 20; i++) {
+          const particle = document.createElement('div');
+          particle.className = 'ca-particle';
+          particle.style.position = 'fixed';
+          particle.style.left = `${centerX}px`;
+          particle.style.top = `${centerY}px`;
+
+          // Random movement
+          const angle = Math.random() * Math.PI * 2;
+          const distance = 50 + Math.random() * 100;
+          const duration = 500 + Math.random() * 1000;
+          const finalX = centerX + Math.cos(angle) * distance;
+          const finalY = centerY + Math.sin(angle) * distance;
+
+          document.body.appendChild(particle);
+
+          // Animate and remove
+          particle.animate([
+            { transform: 'translate(0, 0) scale(1)', opacity: 0.8 },
+            { transform: `translate(${finalX - centerX}px, ${finalY - centerY}px) scale(0)`, opacity: 0 }
+          ], {
+            duration: duration,
+            easing: 'cubic-bezier(0.1, 0.8, 0.2, 1)'
+          }).onfinish = () => {
+            particle.remove();
+          };
+        }
+      }
+    });
+  </script>
+
+
+  <!-- marquee start -->
+
+  <script>
+    // Logo data for each row
+    const lmLogoData = {
+      row1: [
+        { src: "images_webp/client/logo1.webp", alt: "Ashok Leyland" },
+        { src: "images_webp/client/logo2.webp", alt: "Cisco" },
+        { src: "images_webp/client/logo3.webp", alt: "IBM" },
+        { src: "images_webp/client/logo4.webp", alt: "IETE" },
+        { src: "images_webp/client/logo5.webp", alt: "ISTE" },
+
+      ],
+      row2: [
+        { src: "images_webp/client/logo6.webp", alt: "ISTE" },
+        { src: "images_webp/client/logo7.webp", alt: "Oracle" },
+        { src: "images_webp/client/logo8.webp", alt: "Red Hat" },
+        { src: "images_webp/client/logo9.webp", alt: "Roundglass" },
+        { src: "images_webp/client/logo10.webp", alt: "Toyota" },
+
+      ],
+      row3: [
+        { src: "images_webp/client/logo11.webp", alt: "IIT Bombay" },
+        { src: "images_webp/client/logo12.webp", alt: "IIT Kanpur" },
+        { src: "images_webp/client/logo13.webp", alt: "Toyota" },
+        { src: "images_webp/client/logo14.webp", alt: "University of Quebec" },
+        { src: "images_webp/client/logo15.webp", alt: "University of Quebec" },
+      ],
+      row4: [
+        { src: "images_webp/client/logo16.webp", alt: "ISTE" },
+        { src: "images_webp/client/logo17.webp", alt: "Oracle" },
+        { src: "images_webp/client/logo18.webp", alt: "Red Hat" },
+        { src: "images_webp/client/logo19.webp", alt: "Roundglass" },
+        { src: "images_webp/client/logo20.webp", alt: "Toyota" },
+
+      ]
+
+    };
+
+    // Function to create logo cards
+    function createLogoCard(logo) {
+      const card = document.createElement('div');
+      card.className = 'lm-logo-card';
+
+      const img = document.createElement('img');
+      img.src = logo.src;
+      img.alt = logo.alt;
+      img.className = 'lm-logo-image';
+
+      card.appendChild(img);
+      return card;
+    }
+
+    // Function to populate marquee with logos
+    function populateMarquee(marqueeId, logos) {
+      const marquee = document.getElementById(marqueeId);
+
+      // Add original set of logos
+      logos.forEach(logo => {
+        marquee.appendChild(createLogoCard(logo));
+      });
+
+      // Duplicate logos to create seamless loop
+      logos.forEach(logo => {
+        marquee.appendChild(createLogoCard(logo));
+      });
+    }
+
+    // Initialize all marquees
+    window.addEventListener('DOMContentLoaded', () => {
+      populateMarquee('lm-marquee-row1', lmLogoData.row1);
+      populateMarquee('lm-marquee-row2', lmLogoData.row2);
+      populateMarquee('lm-marquee-row3', lmLogoData.row3);
+      populateMarquee('lm-marquee-row4', lmLogoData.row4);
+      // Adjust animation speed based on screen width
+      const adjustSpeed = () => {
+        const marquees = document.querySelectorAll('.lm-marquee');
+        const speed = window.innerWidth < 768 ? '20s' : '30s';
+
+        marquees.forEach(marquee => {
+          marquee.style.animationDuration = speed;
+        });
+      };
+
+      // Initial adjustment and listen for resize
+      adjustSpeed();
+      window.addEventListener('resize', adjustSpeed);
+    });
+  </script>
+  <!-- marquee end -->
+
+  <style>
+    /* Rank card top bar */
+    .rank-card {
+      position: relative;
+      overflow: hidden;
+      transition: transform .2s, box-shadow .2s, border-color .2s;
+    }
+
+    .rank-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #c0281e, #f5a623);
+    }
+
+    .rank-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(192, 40, 30, 0.12);
+      border-color: #c0281e;
+    }
+  </style>
+
+  <section
+    class="section-pad bg-[url('./images/rankingBg.jpg')] bg-cover bg-center px-5 sm:px-16 py-[72px] flex flex-col items-center justify-center">
+    <!-- Section Title -->
+    <h2 class="font-mont font-black text-dark leading-[1.15] mb-8 text-center tracking-wide"
+      style="font-size:clamp(2rem,3vw,2.5rem);">
+      Rankings
+    </h2>
+
+    <!-- Circular Cards Container -->
+    <div class="flex flex-col md:flex-row gap-10 md:gap-16 justify-center items-center w-full max-w-4xl">
+
+      <!-- Card 1 -->
+      <div
+        class="relative flex flex-col items-center justify-center text-center rounded-full bg-white shadow-[0_15px_60px_-15px_rgba(0,0,0,0.15)] border-[1.5px] border-[#dca646] p-8 reveal"
+        style="width: 330px; height: 330px;">
+        <div
+          class="w-[52px] h-[52px] bg-[#dca646] rounded-full flex items-center justify-center text-white mb-5 shadow-md">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94A5.015 5.015 0 0011 15.9V19H7v2h10v-2h-4v-3.1a5.015 5.015 0 003.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-1.99 2.82V7h2v1z" />
+          </svg>
+        </div>
+        <h3 class="font-mont font-black text-dark leading-tight mb-3" style="font-size:2rem;">Ranked No.1</h3>
+        <p class="text-grey text-[13px] font-medium leading-[1.6] max-w-[200px]">In Placements<br>(Maximum Placements
+          Per<br>College)</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="relative flex flex-col items-center justify-center text-center rounded-full bg-white shadow-[0_15px_60px_-15px_rgba(0,0,0,0.15)] border-[1.5px] border-[#dca646] p-8 reveal reveal-delay-1"
+        style="width: 330px; height: 330px;">
+        <div
+          class="w-[52px] h-[52px] bg-[#dca646] rounded-full flex items-center justify-center text-white mb-5 shadow-md">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94A5.015 5.015 0 0011 15.9V19H7v2h10v-2h-4v-3.1a5.015 5.015 0 003.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-1.99 2.82V7h2v1z" />
+          </svg>
+        </div>
+        <h3 class="font-mont font-black text-dark leading-tight mb-3" style="font-size:2rem;">Ranked<br>No.3</h3>
+        <p class="text-grey text-[13px] font-medium leading-[1.6] max-w-[200px]">Among Group of Colleges<br>by PTU -
+          2011</p>
+      </div>
+
+    </div>
+  </section>
+
+  <style>
+    /* Rank card top bar */
+    .rank-card {
+      position: relative;
+      overflow: hidden;
+      transition: transform .2s, box-shadow .2s, border-color .2s;
+    }
+
+    .rank-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #c0281e, #f5a623);
+    }
+
+    .rank-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(192, 40, 30, 0.12);
+      border-color: #c0281e;
+    }
+  </style>
+
+  <!-- ═══════════════════════════════════════════
+       WHY CHOOSE US
+  ═══════════════════════════════════════════ -->
+  <section class="section-pad bg-off-white px-5 sm:px-16 py-[72px]">
+    <div
+      class="inline-block bg-red-pale text-red font-mont font-extrabold text-[10px] tracking-[2.5px] uppercase px-3 py-1 rounded-sm mb-2.5">
+      Our Legacy</div>
+    <h2 class="font-mont font-black uppercase text-dark leading-[1.15] mb-3"
+      style="font-size:clamp(1.6rem,2.5vw,2.4rem);">Why Choose <span class="text-red">Us</span>
+    </h2>
+    <div class="w-[50px] h-[3px] bg-red mb-3"></div>
+    <p class="text-grey text-[15px] max-w-[560px] leading-[1.7] mt-3">Start your journey at one of the top architecture
+      colleges in North India. Discover what makes IGC the perfect choice for your B.Arch degree.</p>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-11">
+
+      <!-- Why Us 1 -->
+      <div class="rank-card bg-white border-[1.5px] border-border rounded-md p-7 text-center reveal">
+        <div class="w-14 h-14 bg-red-pale rounded-full flex items-center justify-center text-[26px] mx-auto mb-3.5">🏆
+        </div>
+        <div class="font-mont font-black text-red leading-none mb-1 text-2xl">Top College</div>
+        <div class="font-mont font-extrabold text-[13px] text-dark uppercase tracking-wide mb-1.5">Ranked in North India
+        </div>
+        <div class="text-[12px] text-grey-light font-medium mb-2.5">Best Architecture College</div>
+        <div class="text-[12px] text-grey leading-relaxed">Consistently ranked among the top architecture colleges in
+          Punjab and North India, delivering excellence in design education.</div>
+      </div>
+
+      <!-- Why Us 2 -->
+      <div class="rank-card bg-white border-[1.5px] border-border rounded-md p-7 text-center reveal reveal-delay-1">
+        <div class="w-14 h-14 bg-red-pale rounded-full flex items-center justify-center text-[26px] mx-auto mb-3.5">🏢
+        </div>
+        <div class="font-mont font-black text-dark leading-none mb-1 text-2xl">Campus</div>
+        <div class="font-mont font-extrabold text-[13px] text-dark uppercase tracking-wide mb-1.5">30+ Acre Location
+        </div>
+        <div class="text-[12px] text-grey-light font-medium mb-2.5">Shivalik Foothills</div>
+        <div class="text-[12px] text-grey leading-relaxed">A lush green 30+ acre campus in the foothills of Shivalik
+          Ranges, offering an inspiring environment for creative minds.</div>
+      </div>
+
+      <!-- Why Us 3 -->
+      <div class="rank-card bg-white border-[1.5px] border-border rounded-md p-7 text-center reveal reveal-delay-2">
+        <div class="w-14 h-14 bg-red-pale rounded-full flex items-center justify-center text-[26px] mx-auto mb-3.5">🏗️
+        </div>
+        <div class="font-mont font-black text-dark leading-none mb-1 text-2xl">Infrastructure</div>
+        <div class="font-mont font-extrabold text-[13px] text-dark uppercase tracking-wide mb-1.5">World-Class
+          Facilities</div>
+        <div class="text-[12px] text-grey-light font-medium mb-2.5">Workshops & Studios</div>
+        <div class="text-[12px] text-grey leading-relaxed">State-of-the-art studios, material labs, and digital
+          representation setups giving students the practical exposure they need.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <style>
+    .ranking-section {
+      background: #fdfdfd;
+      position: relative;
+      overflow: hidden;
+      padding: 60px 0;
+    }
+
+    .ranking-section .widget-title h2 {
+      margin-bottom: 40px;
+      line-height: 1.3;
+      text-align: left;
+    }
+
+    .rank-item {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      width: 160px;
+      height: 160px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 640px) {
+      .rank-item {
+        width: 240px;
+        height: 240px;
+      }
+    }
+
+    .ranking-section .crown_ab {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .ranking-section .crown_ab img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .rankingitem,
+    .ranking-content {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .ranking-logo {
+      background: #f0f0f0;
+      border-radius: 50%;
+      width: 110px;
+      height: 110px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (min-width: 640px) {
+      .ranking-logo {
+        width: 165px;
+        height: 165px;
+        padding: 25px;
+      }
+    }
+
+    .ranking-logo img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    #rank-slider .owl-dots {
+      margin-top: 30px !important;
+      text-align: center;
+    }
+
+    #rank-slider .owl-dot span {
+      background: #e0e0e0 !important;
+      width: 10px !important;
+      height: 10px !important;
+      margin: 5px 6px !important;
+      border-radius: 50% !important;
+      display: inline-block;
+      transition: background 0.3s ease;
+    }
+
+    #rank-slider .owl-dot.active span,
+    #rank-slider .owl-dot:hover span {
+      background: #1B4F9C !important;
+    }
+
+    .position-relative {
+      position: relative !important;
+    }
+
+    .container {
+      width: 100%;
+      padding-right: 15px;
+      padding-left: 15px;
+      margin-right: auto;
+      margin-left: auto;
+      max-width: 1200px;
+    }
+  </style>
+
+  <section class="position-relative ranking-section py-8" data-scroll-index='5' id="tieups">
+    <div class="container">
+      <div class="position-relative zIndex2">
+        <div class="wow fadeInUp px-4 mb-10 text-center">
+          <h2 class="font-display font-black text-igblue-deep text-3xl sm:text-4xl uppercase leading-tight">
+            <span class="text-igred">Accreditation & Industry</span><br> Connect @ IGEF
+          </h2>
+        </div>
+        <div class="rankingBox mt-2">
+          <!-- slider -->
+          <div class="owl-carousel owl-theme text-center" id="rank-slider">
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/1.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/2.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/3.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/4.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/6.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/7.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/8.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/9.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/10.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/11.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/12.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/13.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/14.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/15.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/16.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/17.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/18.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="items position-relative rank-item rankbg1 wow fadeInUp">
+              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="rankingitem">
+                <div class="ranking-content">
+                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/20.webp"
+                      alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════ -->
+  <style>
+    .testimonials-slider {
+      width: 100%;
+      overflow: hidden;
+      position: relative;
+      padding: 20px 0;
+    }
+
+    .testimonials-track {
+      display: flex;
+      gap: 20px;
+      width: max-content;
+      animation: scrollTestimonials 40s linear infinite;
+    }
+
+    .testimonials-track:hover {
+      animation-play-state: paused;
+    }
+
+    .testimonial-card-wrapper {
+      width: 350px;
+      /* Fixed width for consistent scrolling */
+      flex-shrink: 0;
+    }
+
+    @keyframes scrollTestimonials {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        /* Assuming 5 cards, move exactly half the track width for seamless loop */
+        transform: translateX(calc(-50% - 10px));
+      }
+    }
+
+    /* Optional fade edges for smoother entry/exit */
+    .testimonials-slider::before,
+    .testimonials-slider::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      width: 60px;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .testimonials-slider::before {
+      left: 0;
+      background: linear-gradient(to right, white, transparent);
+    }
+
+    .testimonials-slider::after {
+      right: 0;
+      background: linear-gradient(to left, white, transparent);
+    }
+  </style>
+
+  <section id="testimonials" class="py-16 sm:py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="text-center mb-10 reveal">
+        <span
+          class="inline-block bg-igblue/8 text-igblue text-[11px] font-extrabold uppercase tracking-[.1em] px-3.5 py-1.5 rounded border-l-[3px] border-igred mb-3">Alumni
+          Stories</span>
+        <h2 class="font-display font-black text-igblue-deep text-3xl sm:text-4xl uppercase leading-tight">Hear From Our
+          <span class="text-igred">Graduates</span>
+        </h2>
+      </div>
+
+      <div class="testimonials-slider">
+        <div class="testimonials-track">
+
+          <!-- First set of 5 testimonials -->
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"The training sessions were very practical
+                and
+                focused on real-world skills. I got immense support throughout my placement journey, and I'm grateful to
+                be
+                starting my career at BYJU'S."</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  A</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Aditya Kumar Srivastwa</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at BYJU'S
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"I never imagined landing such a good offer
+                right after college. The faculty and placement team were with me every step of the way. Huge thanks for
+                guiding me to this opportunity."</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  K</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Kohinoor Prajapat</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Engineering Graduate</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"It was the hands-on project experience and
+                mock
+                interviews that really helped me stand out. I'm proud to be joining Simran IT and thankful to my mentors
+                for
+                their constant encouragement."</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  M</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Mukul Seth</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at Simran IT</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"Getting placed at Amazon was a dream come
+                true.
+                The personalized guidance I received during my preparation made all the difference. Truly a
+                life-changing
+                experience!"</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  A</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Abhishek Kaushal</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at Amazon</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"The exposure we got to industry trends,
+                along
+                with rigorous coding sessions and real-time case studies, helped me grow in confidence. Joining Cerner
+                is
+                just the beginning!"</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  G</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Gurpreet Randhawa</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at Cerner</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Duplicate set of 5 testimonials for seamless infinite loop -->
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"The training sessions were very practical
+                and
+                focused on real-world skills. I got immense support throughout my placement journey, and I'm grateful to
+                be
+                starting my career at BYJU'S."</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  A</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Aditya Kumar Srivastwa</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at BYJU'S
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"I never imagined landing such a good offer
+                right after college. The faculty and placement team were with me every step of the way. Huge thanks for
+                guiding me to this opportunity."</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  K</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Kohinoor Prajapat</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Engineering Graduate</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"It was the hands-on project experience and
+                mock
+                interviews that really helped me stand out. I'm proud to be joining Simran IT and thankful to my mentors
+                for
+                their constant encouragement."</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  M</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Mukul Seth</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at Simran IT</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"Getting placed at Amazon was a dream come
+                true.
+                The personalized guidance I received during my preparation made all the difference. Truly a
+                life-changing
+                experience!"</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  A</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Abhishek Kaushal</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at Amazon</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card-wrapper">
+            <div
+              class="h-full bg-slate-50 border border-slate-200 rounded-xl p-6 relative hover:border-igblue hover:shadow-card transition-all">
+              <div class="absolute top-4 right-5 font-serif text-7xl text-igblue/6 leading-none select-none">"</div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3">★★★★★</div>
+              <p class="text-slate-600 text-sm leading-relaxed italic mb-5">"The exposure we got to industry trends,
+                along
+                with rigorous coding sessions and real-time case studies, helped me grow in confidence. Joining Cerner
+                is
+                just the beginning!"</p>
+              <div class="flex items-center gap-3 border-t border-slate-200 pt-4 mt-auto">
+                <div
+                  class="w-10 h-10 rounded-full bg-igblue flex items-center justify-center font-bold text-white text-base shrink-0">
+                  G</div>
+                <div>
+                  <div class="text-sm font-extrabold text-igblue-deep">Gurpreet Randhawa</div>
+                  <div class="text-[11px] font-bold text-igred uppercase tracking-wide">Placed at Cerner</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     FAQ SECTION
+═══════════════════════════════════════════════ -->
+
+  <style>
+    /* ── base ── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #f5f5f5;
+    }
+
+    /* ── section wrapper ── */
+    .faq-section {
+      background: linear-gradient(160deg, #f5f5f5 0%, #eef2fb 60%, #f5f5f5 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* decorative geometry */
+    .faq-section::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -120px;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(27, 79, 156, .07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .faq-section::after {
+      content: '';
+      position: absolute;
+      bottom: -100px;
+      left: -80px;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(204, 30, 30, .05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* ── badge ── */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(204, 30, 30, .08);
+      border: 1px solid rgba(204, 30, 30, .18);
+      color: #CC1E1E;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 99px;
+    }
+
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #CC1E1E;
+    }
+
+    /* ── category tabs ── */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      font-family: 'Montserrat', sans-serif;
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .04em;
+      padding: 8px 20px;
+      border-radius: 99px;
+      border: 1.5px solid #d0d8ec;
+      background: #fff;
+      color: #1B4F9C;
+      cursor: pointer;
+      transition: all .22s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: #1B4F9C;
+      background: rgba(27, 79, 156, .05);
+    }
+
+    .tab-btn.active {
+      background: #1B4F9C;
+      border-color: #1B4F9C;
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(27, 79, 156, .28);
+    }
+
+    /* ── accordion card ── */
+    .faq-card {
+      background: #fff;
+      border: 1.5px solid rgba(27, 79, 156, .1);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: box-shadow .25s ease, border-color .25s ease;
+    }
+
+    .faq-card:hover {
+      box-shadow: 0 8px 32px rgba(27, 79, 156, .1);
+      border-color: rgba(27, 79, 156, .2);
+    }
+
+    .faq-card.open {
+      border-color: rgba(27, 79, 156, .35);
+      box-shadow: 0 10px 40px rgba(27, 79, 156, .13);
+    }
+
+    /* ── question row ── */
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 24px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .faq-icon-box {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #1B4F9C, #3367c0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .9rem;
+      transition: background .25s;
+    }
+
+    .faq-card.open .faq-icon-box {
+      background: linear-gradient(135deg, #CC1E1E, #e03030);
+    }
+
+    .faq-question {
+      flex: 1;
+      font-family: 'Montserrat', sans-serif;
+      font-size: .95rem;
+      font-weight: 700;
+      color: #091f4a;
+      line-height: 1.45;
+    }
+
+    .faq-chevron {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1.5px solid #d0d8ec;
+      background: #f5f7fc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform .3s ease, background .25s, border-color .25s;
+    }
+
+    .faq-card.open .faq-chevron {
+      transform: rotate(180deg);
+      background: #CC1E1E;
+      border-color: #CC1E1E;
+    }
+
+    .faq-card.open .faq-chevron svg {
+      stroke: #fff;
+    }
+
+    /* ── answer panel ── */
+    .faq-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .38s cubic-bezier(.4, 0, .2, 1), padding .38s ease;
+    }
+
+    .faq-card.open .faq-body {
+      max-height: 480px;
+    }
+
+    .faq-body-inner {
+      padding: 0 24px 24px 76px;
+    }
+
+    .faq-answer {
+      font-size: .88rem;
+      color: #555;
+      line-height: 1.75;
+    }
+
+    .faq-divider {
+      height: 1px;
+      background: rgba(27, 79, 156, .07);
+      margin: 0 24px;
+    }
+
+    /* ── highlight link ── */
+    .faq-answer a {
+      color: #CC1E1E;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* ── CTA banner ── */
+    .cta-banner {
+      background: linear-gradient(110deg, #091f4a 0%, #0f3370 60%, #1B4F9C 100%);
+      border-radius: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      top: -40px;
+      right: -60px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .04);
+      pointer-events: none;
+    }
+
+    .cta-banner::after {
+      content: '';
+      position: absolute;
+      bottom: -30px;
+      left: 30%;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: rgba(204, 30, 30, .12);
+      pointer-events: none;
+    }
+
+    /* ── reveal ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 80ms;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 160ms;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 240ms;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 320ms;
+    }
+
+    .reveal-delay-5 {
+      transition-delay: 400ms;
+    }
+
+    /* ── count badge ── */
+    .num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 20px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, .2);
+      font-size: .65rem;
+      font-weight: 700;
+      padding: 0 6px;
+      margin-left: 6px;
+    }
+
+    .tab-btn.active .num-badge {
+      background: rgba(255, 255, 255, .25);
+    }
+
+    .tab-btn:not(.active) .num-badge {
+      background: rgba(27, 79, 156, .1);
+      color: #1B4F9C;
+    }
+
+    /* progress bar at top of section */
+    .section-bar {
+      height: 3px;
+      background: linear-gradient(90deg, #CC1E1E 0%, #F0B429 50%, #1B4F9C 100%);
+    }
+  </style>
+  <section class="faq-section py-20 px-4">
+    <div class="section-bar absolute top-0 left-0 right-0"></div>
+
+    <div class="max-w-4xl mx-auto">
+
+      <!-- ── Header ── -->
+      <div class="text-center mb-12 reveal">
+        <span class="badge"><span class="badge-dot"></span>Student Support</span>
+        <h2 class="font-display text-3xl md:text-4xl font-black text-igblue-deep mt-4 mb-4 leading-tight"
+          style="color:#091f4a;">
+          Frequently Asked
+          <span style="color:#CC1E1E;">Questions</span>
+        </h2>
+        <p class="text-sm text-gray-500 font-sans max-w-xl mx-auto leading-relaxed">
+          Everything you need to know about admissions, fees, scholarships, and campus life—answered by our team.
+        </p>
+      </div>
+
+      <!-- ── Category Tabs ── -->
+      <div class="tab-bar mb-10 reveal reveal-delay-1" id="tabBar">
+        <button class="tab-btn active" data-cat="all">All <span class="num-badge">6</span></button>
+        <button class="tab-btn" data-cat="admissions">Admissions <span class="num-badge">4</span></button>
+        <button class="tab-btn" data-cat="campus">Campus Life <span class="num-badge">2</span></button>
+      </div>
+
+      <!-- ── FAQ List ── -->
+      <div id="faqList" class="flex flex-col gap-3 reveal reveal-delay-2">
+
+        <!-- ADMISSIONS -->
+        <div class="faq-card" data-cat="admissions">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            <span class="faq-icon-box">🎓</span>
+            <span class="faq-question">What are the eligibility criteria for admission to undergraduate
+              programmes?</span>
+            <span class="faq-chevron">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#1B4F9C" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 4 6.5 9 11 4" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-divider"></div>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p class="faq-answer">Candidates must have passed 10+2 with at least <strong>50% aggregate marks</strong>
+                in Physics, Chemistry, and Mathematics, OR passed a 10+3 Diploma Examination with Mathematics as a
+                compulsory subject (min. 50% aggregate). Additionally, clearing the <strong>National Aptitude Test in
+                  Architecture (NATA)</strong> or equivalent competent authority exam like JEE Main Paper 2 is
+                mandatory. <a href="#">View detailed eligibility ›</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="admissions">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            <span class="faq-icon-box">📋</span>
+            <span class="faq-question">How do I apply online and what documents are required?</span>
+            <span class="faq-chevron">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#1B4F9C" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 4 6.5 9 11 4" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-divider"></div>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p class="faq-answer">Visit our official portal and click <strong>"Apply Now"</strong>. You'll need: 10th
+                & 12th mark sheets, a recent passport-size photograph, transfer certificate, and your <strong>NATA / JEE
+                  Main Paper 2 Scorecard</strong> (mandatory). Upload all documents
+                in PDF/JPG format (max 2 MB each). <a href="#">Start your application ›</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="admissions">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            <span class="faq-icon-box">🏛️</span>
+            <span class="faq-question">Is the college approved by the Council of Architecture (COA)?</span>
+            <span class="faq-chevron">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#1B4F9C" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 4 6.5 9 11 4" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-divider"></div>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p class="faq-answer">Yes, the Indo Global College of Architecture is approved by the Council of
+                Architecture (COA) and the AICTE. It is affiliated with I.K. Gujral Punjab Technical University
+                (IKGPTU).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="admissions">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            <span class="faq-icon-box">⭐</span>
+            <span class="faq-question">What makes Indo Global Architecture different from other colleges?</span>
+            <span class="faq-chevron">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#1B4F9C" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 4 6.5 9 11 4" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-divider"></div>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p class="faq-answer">Our pedagogy focuses on "Learning by Doing." Beyond classroom theory, we emphasize:
+              </p>
+              <ul class="list-disc pl-5 mt-2 space-y-1 faq-answer">
+                <li><strong>Site Visits:</strong> Frequent trips to construction sites and heritage buildings.</li>
+                <li><strong>Workshops:</strong> Hands-on model-making and material testing.</li>
+                <li><strong>Expert Guest Lectures:</strong> Sessions led by practicing architects and urban planners to
+                  provide real-world insights.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- CAMPUS LIFE -->
+        <div class="faq-card" data-cat="campus">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            <span class="faq-icon-box">🏗️</span>
+            <span class="faq-question">How is the campus infrastructure for Architecture students?</span>
+            <span class="faq-chevron">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#1B4F9C" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 4 6.5 9 11 4" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-divider"></div>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p class="faq-answer">The Architecture college is housed in a dedicated building within a 54-acre campus.
+                Key facilities include:</p>
+              <ul class="list-disc pl-5 mt-2 space-y-1 faq-answer">
+                <li>Fully equipped <strong>Design Studios</strong> for practical drafting and design.</li>
+                <li>Specialized laboratories: <strong>Building Materials Lab, Structural Systems Lab</strong>, and an
+                  <strong>Environmental & Photography Lab</strong>.
+                </li>
+                <li>A <strong>Computer Lab</strong> with relevant architectural software and a <strong>Carpentry
+                    Workshop</strong> for model making.</li>
+                <li>On-campus hostel facilities for both boys and girls.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-card" data-cat="campus">
+          <button class="faq-trigger" onclick="toggleFaq(this)">
+            <span class="faq-icon-box">🚌</span>
+            <span class="faq-question">Are there transport facilities for day scholars?</span>
+            <span class="faq-chevron">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="#1B4F9C" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="2 4 6.5 9 11 4" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-divider"></div>
+          <div class="faq-body">
+            <div class="faq-body-inner">
+              <p class="faq-answer">Yes. The Indo Global Group of Colleges operates a dedicated fleet of buses that
+                cover major areas across Chandigarh, Mohali, Panchkula, Ambala, and Patiala. This makes the campus
+                easily accessible for students who do not wish to stay in the hostels.</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /faqList -->
+
+      <!-- ── CTA Banner ── -->
+      <div class="cta-banner mt-14 p-8 md:p-10 reveal reveal-delay-3">
+        <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <p class="text-xs font-bold tracking-widest text-blue-300 uppercase mb-2">Still have questions?</p>
+            <h3 class="font-display text-xl md:text-2xl font-bold text-white leading-snug">Our admissions counsellors<br
+                class="hidden md:block" /> are here to help you.</h3>
+            <!-- <p class="text-sm text-blue-200 mt-2">Mon – Sat · 9:00 AM to 6:00 PM IST</p> -->
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+            <a href="tel:+917307211222"
+              class="inline-flex items-center gap-2 bg-igred-DEFAULT text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-igred-dark transition-colors shadow-lg"
+              style="background:#CC1E1E;">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              Call Us Now
+            </a>
+            <a href="#"
+              class="inline-flex items-center gap-2 border border-white/30 text-white font-bold text-sm px-6 py-3 rounded-xl hover:bg-white/10 transition-colors backdrop-blur-sm">
+              <!-- <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg> -->
+              Apply Now
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+     JS
+═══════════════════════════════════════════════ -->
+  <script>
+    /* ── Accordion ── */
+    function toggleFaq(btn) {
+      const card = btn.closest('.faq-card');
+      const isOpen = card.classList.contains('open');
+      // close all
+      document.querySelectorAll('.faq-card.open').forEach(c => c.classList.remove('open'));
+      // open clicked if it was closed
+      if (!isOpen) card.classList.add('open');
+    }
+
+    /* ── Category filter ── */
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        document.querySelectorAll('.faq-card').forEach(card => {
+          const match = cat === 'all' || card.dataset.cat === cat;
+          card.style.display = match ? '' : 'none';
+          card.classList.remove('open');
+        });
+      });
+    });
+
+    /* ── Reveal on scroll ── */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); observer.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+  <!-- ═══════════════════════════════════════════
+       FLOATING CALL BUTTON
+  ═══════════════════════════════════════════ -->
+  <a href="tel:+917307211222" title="Call for Admissions"
+    class="fixed bottom-6 right-6 z-[300] bg-igred text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-float animate-pulse-ring hover:scale-110 transition-transform">
+    📞
+  </a>
+
+  <!-- ═══════════════════════════════════════════
+       JS: Mobile Menu + Scroll Reveal
+  ═══════════════════════════════════════════ -->
+  <script>
+    // Mobile hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    });
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(el => io.observe(el));
+
+    // Smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+  <!-- Owl Carousel JS -->
+  <script src="css/carousel/owl.carousel.min.js"></script>
+  <script src="js/custom.js"></script>
+  <!-- State → City dropdown -->
+  <script src="js/form/state_api.js"></script>
+  <script>
+    var s = document.createElement("script");
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = "https://widgets.nopaperforms.com/emwgts.js";
+    document.body.appendChild(s);
+  </script>
+
+<div style="background:#1a1a1a;color:#cccccc;text-align:center;padding:14px 20px;font-size:13px;font-family:Arial,sans-serif;letter-spacing:0.3px;">
+  &copy; 2026 &mdash; All Rights Reserved. Website Designed and Developed by
+  <a href="https://stealthdigital.in" target="_blank" rel="noopener noreferrer"
+     style="color:#f5a623;text-decoration:none;font-weight:bold;">Stealth Digital</a>
+</div>
+</body>
+
+</html>
