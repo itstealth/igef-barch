@@ -6,7 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Indo Global College of Architecture – Top B.Arch College in Chandigarh | NATA</title>
   <!-- Preloads for LCP and Fonts -->
-  <link rel="preload" href="images_webp/Architecture.webp" as="image" fetchpriority="high" />
+  <link rel="preload" href="images_webp/Architecture_mobile.webp" as="image" media="(max-width: 767px)" fetchpriority="high" />
+  <link rel="preload" href="images_webp/Architecture.webp" as="image" media="(min-width: 768px)" fetchpriority="high" />
 
   <meta name="description"
     content="Launch your design career at Indo Global College of Architecture. Leading B.Arch college near Chandigarh. CoA approved 5-year Architecture course. Admissions open." />
@@ -48,9 +49,9 @@
       <div class="flex items-center justify-between h-auto lg:h-auto py-2">
         <!-- Logo -->
         <a href="#" class="flex items-center gap-4 sm:gap-5 shrink-0">
-          <img width="3174" height="867" fetchpriority="high" src="images/logo_bold.webp" alt="Indo Global Group of Colleges"
+          <img width="3174" height="867" fetchpriority="high" src="images/logo_bold.webp" srcset="images_webp/logo_bold_mobile.webp 767w, images/logo_bold.webp 3174w" sizes="(max-width: 767px) 767px, 3174px" alt="Indo Global Group of Colleges"
             class="h-12 sm:h-16 w-auto object-contain" />
-          <img width="120" height="113" fetchpriority="high" src="images/24-Years-Logo.png" alt="24 Years of Excellence" class="h-14 w-full object-contain" />
+          <img width="120" height="113" fetchpriority="high" src="images/24-Years-Logo.png" srcset="images_webp/24-Years-Logo_mobile.webp 767w, images/24-Years-Logo.png 120w" sizes="(max-width: 767px) 767px, 120px" alt="24 Years of Excellence" class="h-14 w-full object-contain" />
           <div class="leading-tight">
           </div>
         </a>
@@ -181,7 +182,7 @@
           </div>
 
           <!-- Form Body -->
-          <div class="npf_wgts" data-height="415px" data-w="43a95eede1de9c18c5f7cc23a822c538"></div>
+          <div class="npf_wgts" data-height="415px" data-w="43a95eede1de9c18c5f7cc23a822c538" style="min-height: 415px;"></div>
         </div>
 
         <!-- Stats Row -->
@@ -1847,7 +1848,9 @@
       window.addEventListener(evt, loadDeferredScripts, {passive: true, once: true})
     );
     // Fallback trigger after 3500ms
-    setTimeout(loadDeferredScripts, 3500);
+    if (window.innerWidth >= 768) {
+      setTimeout(loadDeferredScripts, 3500);
+    }
   </script>
 
 <div style="background:#1a1a1a;color:#cccccc;text-align:center;padding:14px 20px;font-size:13px;font-family:Arial,sans-serif;letter-spacing:0.3px;">
