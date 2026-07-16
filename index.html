@@ -5,11 +5,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Indo Global College of Architecture – Top B.Arch College in Chandigarh | NATA</title>
+  <!-- Preloads for LCP and Fonts -->
+  <link rel="preload" href="https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80&auto=format&fit=crop" as="image" />
+
   <meta name="description"
     content="Launch your design career at Indo Global College of Architecture. Leading B.Arch college near Chandigarh. CoA approved 5-year Architecture course. Admissions open." />
   <link rel="icon" type="image/png" href="https://indoglobalcollege.in/architecture-barch-comp/images/favicon.ico" />
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/tailwind.min.css" />
   <!-- Google Tag Manager -->
   <script>(function (w, d, s, l, i) {
       w[l] = w[l] || []; w[l].push({
@@ -26,164 +29,17 @@
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Merriweather:wght@700;900&display=swap"
     rel="stylesheet" />
   <!-- jQuery -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
   <!-- Owl Carousel CSS -->
   <link rel="stylesheet" href="css/carousel/owl.carousel.min.css" />
   <link rel="stylesheet" href="css/carousel/owl.theme.default.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/custom.css" />
   <!-- Validation Engine CSS -->
   <link rel="stylesheet" href="js/form/validationEngine.jquery.css" />
 
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            igblue: { DEFAULT: '#1B4F9C', dark: '#0f3370', deep: '#091f4a', light: '#3367c0' },
-            igred: { DEFAULT: '#CC1E1E', dark: '#a81818', light: '#e03030' },
-            igold: '#F0B429', red: '#c0281e',
-            'red-dark': '#961f17',
-            'red-deeper': '#7a1710',
-            'red-light': '#e84235',
-            'red-pale': '#fdf0ef',
-            dark: '#1a1a1a',
-            'grey-dark': '#2e2e2e',
-            grey: '#555555',
-            'grey-light': '#888888',
-            border: '#e0e0e0',
-            gold: '#f5a623',
-            'off-white': '#f5f5f5',
-          },
-          fontFamily: {
-            sans: ['Montserrat', 'sans-serif'],
-            display: ['Merriweather', 'serif'],
-          },
-          backgroundImage: {
-            'hero-img': "linear-gradient(105deg,rgba(9,31,74,.93) 0%,rgba(15,51,112,.87) 42%,rgba(9,31,74,.65) 100%),url('https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80&auto=format&fit=crop')",
-            'campus-img': "linear-gradient(135deg,rgba(15,51,112,.7) 0%,rgba(9,31,74,.5) 100%),url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900&q=80&auto=format&fit=crop')",
-          },
-          boxShadow: {
-            'form': '0 28px 80px rgba(0,0,0,.32)',
-            'card': '0 8px 32px rgba(27,79,156,.1)',
-            'btn': '0 6px 20px rgba(204,30,30,.38)',
-            'float': '0 6px 24px rgba(204,30,30,.45)',
-          },
-          keyframes: {
-            'pulse-ring': {
-              '0%': { boxShadow: '0 0 0 0 rgba(204,30,30,.55)' },
-              '70%': { boxShadow: '0 0 0 14px rgba(204,30,30,0)' },
-              '100%': { boxShadow: '0 0 0 0 rgba(204,30,30,0)' },
-            },
-            fadeUp: {
-              from: { opacity: '0', transform: 'translateY(22px)' },
-              to: { opacity: '1', transform: 'translateY(0)' },
-            },
-          },
-          animation: {
-            'pulse-ring': 'pulse-ring 2s infinite',
-            'fadeUp': 'fadeUp .55s ease both',
-          },
-        },
-      },
-    };
-  </script>
-  <style>
-    /* Custom utilities not easily doable in Tailwind config */
-    .font-display {
-      font-family: 'Merriweather', serif;
-    }
-
-    .hero-bg {
-      background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.6)), url('images/Architecture.png');
-      background-size: cover;
-      background-position: center;
-    }
-
-    .campus-bg {
-      background-image: linear-gradient(135deg, rgba(15, 51, 112, .7) 0%, rgba(9, 31, 74, .5) 100%), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900&q=80&auto=format&fit=crop');
-      background-size: cover;
-      background-position: center;
-    }
-
-    .placement-bg {
-      background: linear-gradient(135deg, #091f4a 0%, #0f3370 100%);
-    }
-
-    /* Reveal animation */
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity .55s ease, transform .55s ease;
-    }
-
-    .reveal.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .reveal-delay-1 {
-      transition-delay: 80ms;
-    }
-
-    .reveal-delay-2 {
-      transition-delay: 160ms;
-    }
-
-    .reveal-delay-3 {
-      transition-delay: 240ms;
-    }
-
-    .reveal-delay-4 {
-      transition-delay: 320ms;
-    }
-
-    .reveal-delay-5 {
-      transition-delay: 400ms;
-    }
-
-    .reveal-delay-6 {
-      transition-delay: 480ms;
-    }
-
-    /* Custom select arrow */
-    select {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%236b7a99' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right .75rem center;
-    }
-
-    /* Nav underline hover */
-    .nav-link {
-      position: relative;
-    }
-
-    .nav-link::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      bottom: -4px;
-      width: 0;
-      height: 2px;
-      background: #CC1E1E;
-      transition: width .2s;
-    }
-
-    .nav-link:hover::after {
-      width: 100%;
-    }
-
-    /* Mobile menu */
-    #mobile-menu {
-      transition: max-height .3s ease, opacity .3s ease;
-      max-height: 0;
-      opacity: 0;
-      overflow: hidden;
-    }
-
-    #mobile-menu.open {
-      max-height: 600px;
-      opacity: 1;
-    }
-  </style>
+  
+  
 </head>
 
 <body class="font-sans text-igblue-deep bg-white antialiased">
@@ -199,9 +55,9 @@
       <div class="flex items-center justify-between h-auto lg:h-auto py-2">
         <!-- Logo -->
         <a href="#" class="flex items-center gap-4 sm:gap-5 shrink-0">
-          <img src="images/logo_bold.webp" alt="Indo Global Group of Colleges"
+          <img width="3174" height="867" loading="lazy" decoding="async" src="images/logo_bold.webp" alt="Indo Global Group of Colleges"
             class="h-12 sm:h-16 w-auto object-contain" />
-          <img src="images/24-Years-Logo.png" alt="24 Years of Excellence" class="h-14 w-full object-contain" />
+          <img width="120" height="113" loading="lazy" decoding="async" src="images/24-Years-Logo.png" alt="24 Years of Excellence" class="h-14 w-full object-contain" />
           <div class="leading-tight">
           </div>
         </a>
@@ -375,7 +231,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 xl:gap-20 items-center">
         <!-- Image Block -->
         <div class="reveal relative">
-          <img src="images/about-igef.png" alt="About Indo Global Education Foundation"
+          <img width="993" height="915" loading="lazy" decoding="async" src="images/about-igef.png" alt="About Indo Global Education Foundation"
             class="rounded-xl h-72 sm:h-96 lg:h-auto w-full object-cover" />
           <!-- Year Badge -->
           <div
@@ -439,427 +295,10 @@
   </section>
 
   <!-- COURSES -->
-  <style>
-    :root {
-      --red: #c0281e;
-      --red-dark: #961f17;
-      --red-deeper: #7a1710;
-      --red-light: #e84235;
-      --red-pale: #fdf0ef;
-      --white: #ffffff;
-      --off-white: #f5f5f5;
-      --dark: #1a1a1a;
-      --grey-dark: #2e2e2e;
-      --grey: #555555;
-      --grey-light: #888888;
-      --border: #e0e0e0;
-      --gold-accent: #f5a623;
-    }
-
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Open Sans', sans-serif;
-      color: var(--dark);
-      background: var(--white);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    .section {
-      padding: 72px 60px;
-    }
-
-    .section.bg-light {
-      background: var(--off-white);
-    }
-
-    .section.bg-red {
-      background: linear-gradient(135deg, var(--red-deeper), var(--red));
-    }
-
-    .sec-label {
-      display: inline-block;
-      background: var(--red-pale);
-      color: var(--red);
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 10px;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      padding: 4px 12px;
-      border-radius: 2px;
-      margin-bottom: 10px;
-    }
-
-    .sec-label.on-dark {
-      background: rgba(255, 255, 255, 0.12);
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    .sec-title {
-      font-family: 'Montserrat', sans-serif;
-      font-size: clamp(1.6rem, 2.5vw, 2.4rem);
-      font-weight: 900;
-      color: var(--dark);
-      text-transform: uppercase;
-      line-height: 1.15;
-      margin-bottom: 12px;
-    }
-
-    .sec-title.on-dark {
-      color: var(--white);
-    }
-
-    .sec-title .red {
-      color: var(--red);
-    }
-
-    .sec-title .gold {
-      color: var(--gold-accent);
-    }
-
-    .sec-sub {
-      color: var(--grey);
-      font-size: 15px;
-      max-width: 560px;
-      line-height: 1.7;
-    }
-
-    .sec-sub.on-dark {
-      color: rgba(255, 255, 255, 0.65);
-    }
-
-    .sec-divider {
-      width: 50px;
-      height: 3px;
-      background: var(--red);
-      margin: 14px 0 0;
-    }
-
-    .sec-divider.gold {
-      background: var(--gold-accent);
-    }
-
-    @media (max-width: 960px) {
-      .section {
-        padding: 56px 28px;
-      }
-    }
-
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(22px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .fade-up {
-      opacity: 0;
-    }
-
-    .fade-up.visible {
-      animation: fadeUp 0.55s ease both;
-    }
-
-    .courses-grid {
-      display: grid;
-      grid-template-columns: repeat(1, 1fr);
-      gap: 16px;
-      margin-top: 44px;
-    }
-
-    @media (min-width: 640px) {
-      .courses-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (min-width: 1024px) {
-      .courses-grid {
-        grid-template-columns: repeat(4, 1fr);
-      }
-    }
-
-    .course-card {
-      background: var(--white);
-      border: 1.5px solid var(--border);
-      border-radius: 4px;
-      padding: 22px 20px;
-      cursor: pointer;
-      position: relative;
-      overflow: hidden;
-      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
-    }
-
-    .course-card::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: var(--red);
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform 0.3s;
-    }
-
-    .course-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 10px 36px rgba(192, 40, 30, 0.12);
-      border-color: var(--red);
-    }
-
-    .course-card:hover::after {
-      transform: scaleX(1);
-    }
-
-    .course-icon {
-      width: 46px;
-      height: 46px;
-      background: var(--red-pale);
-      border-radius: 4px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      margin-bottom: 14px;
-    }
-
-    .course-name {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 15px;
-      color: var(--dark);
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .course-meta {
-      color: var(--grey);
-      font-size: 12px;
-      margin-bottom: 12px;
-      line-height: 1.4;
-    }
-
-    .course-badge {
-      display: inline-block;
-      background: var(--red);
-      color: white;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 2px;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-    }
-
-    .course-arrow {
-      position: absolute;
-      top: 20px;
-      right: 20px;
-      color: var(--red);
-      font-size: 18px;
-      opacity: 0;
-      transform: translateX(-4px);
-      transition: all 0.2s;
-    }
-
-    .course-card:hover .course-arrow {
-      opacity: 1;
-      transform: translateX(0);
-    }
-  </style>
+  
 
   <!-- accreditation -->
-  <style>
-    .aff2-wrap {
-      background: #f5f5f5;
-      padding: 60px 40px;
-      font-family: 'Montserrat', sans-serif;
-    }
-
-    .aff2-header {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-
-    .aff2-header h2 {
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: #CC1E1E;
-      margin: 0 0 12px;
-    }
-
-    .aff2-header h1 {
-      font-size: 32px;
-      font-weight: 700;
-      color: #1B4F9C;
-      margin: 0 0 14px;
-      line-height: 1.2;
-    }
-
-    .aff2-rule {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      margin-top: 4px;
-    }
-
-    .aff2-rule-line {
-      width: 60px;
-      height: 1.5px;
-      background: #e0e0e0;
-    }
-
-    .aff2-rule-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #CC1E1E;
-    }
-
-    .aff2-grid {
-      display: flex;
-      justify-content: center;
-      gap: 0;
-      flex-wrap: wrap;
-      border: 1.5px solid #e0e0e0;
-      border-radius: 14px;
-      overflow: hidden;
-      background: #fff;
-      max-width: 860px;
-      margin: 0 auto;
-      box-shadow: 0 4px 32px rgba(27, 79, 156, 0.08);
-    }
-
-    .aff2-card {
-      flex: 1;
-      min-width: 220px;
-      padding: 40px 32px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 18px;
-      border-right: 1.5px solid #e0e0e0;
-      background: #fff;
-      transition: background 0.2s;
-      position: relative;
-    }
-
-    .aff2-card:last-child {
-      border-right: none;
-    }
-
-    .aff2-card:hover {
-      background: #f8faff;
-    }
-
-    .aff2-card:hover .aff2-top-bar {
-      background: #CC1E1E;
-    }
-
-    .aff2-top-bar {
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: #1B4F9C;
-      transition: background 0.2s;
-    }
-
-    .aff2-logo-box {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      background: #fff;
-      border: 1.5px solid #e0e0e0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      flex-shrink: 0;
-    }
-
-    .aff2-logo-box img {
-      width: 130px;
-      height: 130px;
-      object-fit: contain;
-    }
-
-    .aff2-ca-text {
-      font-family: Georgia, serif;
-      font-size: 48px;
-      font-weight: 900;
-      color: #111;
-      letter-spacing: -4px;
-      line-height: 1;
-    }
-
-    .aff2-name {
-      font-size: 14px;
-      font-weight: 700;
-      color: #1a1a1a;
-      text-align: center;
-      line-height: 1.5;
-    }
-
-    .aff2-type {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: #1B4F9C;
-      background: #eef3fc;
-      border-radius: 20px;
-      padding: 4px 14px;
-    }
-
-    .aff2-loc {
-      font-size: 12px;
-      color: #888;
-      text-align: center;
-    }
-
-    .aff2-footer {
-      text-align: center;
-      margin-top: 32px;
-      font-size: 12px;
-      color: #888;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .aff2-footer-dot {
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-      background: #CC1E1E;
-      display: inline-block;
-    }
-  </style>
+  
 
   <div class="aff2-wrap">
     <div class="aff2-header">
@@ -878,7 +317,7 @@
       <div class="aff2-card">
         <div class="aff2-top-bar"></div>
         <div class="aff2-logo-box">
-          <img src="images_webp/logo1 (3).webp"
+          <img width="192" height="192" loading="lazy" decoding="async" alt="Indo Global College" src="images_webp/logo1 (3).webp"
             onerror="this.src=''; this.parentNode.innerHTML='<span style=\'font-size:13px;font-weight:700;color:#1B4F9C;text-align:center;line-height:1.3;\'>PTU</span>'"
             alt="PTU" />
         </div>
@@ -889,7 +328,7 @@
       <div class="aff2-card">
         <div class="aff2-top-bar"></div>
         <div class="aff2-logo-box">
-          <img src="images_webp/logo4.webp"
+          <img width="280" height="180" loading="lazy" decoding="async" alt="Indo Global College" src="images_webp/logo4.webp"
             onerror="this.src=''; this.parentNode.innerHTML='<span class=\'aff2-ca-text\'>ca</span>'"
             alt="Council of Architecture" />
         </div>
@@ -900,7 +339,7 @@
       <div class="aff2-card">
         <div class="aff2-top-bar"></div>
         <div class="aff2-logo-box">
-          <img src="images_webp/logo3 (1).webp"
+          <img width="180" height="180" loading="lazy" decoding="async" alt="Indo Global College" src="images_webp/logo3 (1).webp"
             onerror="this.src=''; this.parentNode.innerHTML='<span style=\'font-size:13px;font-weight:700;color:#c47a00;text-align:center;line-height:1.3;\'>AICTE</span>'"
             alt="AICTE" />
         </div>
@@ -1157,7 +596,7 @@
 
             <div
               class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
-              <img src="images/cerner.svg" alt="Cerner" class="max-h-full max-w-[80%] object-contain" />
+              <img loading="lazy" decoding="async" src="images/cerner.svg" alt="Cerner" class="max-h-full max-w-[80%] object-contain" />
             </div>
 
             <div class="text-center space-y-4 w-full">
@@ -1187,7 +626,7 @@
             class="relative light-card rounded-2xl p-6 h-full card-hover shadow-card-light group-hover:shadow-card-hover bg-white flex flex-col items-center">
             <div
               class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
-              <img src="images/amazon-logo.webp" alt="Amazon" class="max-h-full max-w-[80%] object-contain" />
+              <img width="256" height="96" loading="lazy" decoding="async" src="images/amazon-logo.webp" alt="Amazon" class="max-h-full max-w-[80%] object-contain" />
             </div>
 
             <div class="text-center space-y-4 w-full">
@@ -1217,7 +656,7 @@
             class="relative light-card rounded-2xl p-6 h-full card-hover shadow-card-light group-hover:shadow-card-hover bg-white flex flex-col items-center">
             <div
               class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
-              <img src="images/trantor.webp" alt="Trantor" class="max-h-full max-w-full object-contain" />
+              <img width="170" height="46" loading="lazy" decoding="async" src="images/trantor.webp" alt="Trantor" class="max-h-full max-w-full object-contain" />
             </div>
 
             <div class="text-center space-y-4 w-full">
@@ -1247,7 +686,7 @@
             class="relative light-card rounded-2xl p-6 h-full card-hover shadow-card-light group-hover:shadow-card-hover bg-white flex flex-col items-center">
             <div
               class="h-[70px] w-full flex items-center justify-center mb-5 bg-slate-50 rounded-xl mt-3 border border-slate-100 p-2">
-              <img src="images/cerebry.svg" alt="Cerebry" class="max-h-full max-w-[80%] object-contain" />
+              <img loading="lazy" decoding="async" src="images/cerebry.svg" alt="Cerebry" class="max-h-full max-w-[80%] object-contain" />
             </div>
 
             <div class="text-center space-y-4 w-full">
@@ -1275,60 +714,7 @@
     </div>
   </section>
 
-  <style>
-    body {
-      font-family: 'Montserrat', sans-serif;
-    }
-
-    .font-display {
-      font-family: 'Merriweather', serif;
-    }
-
-    .light-card {
-      background: #ffffff;
-      border: 1.5px solid #e0e0e0;
-    }
-
-    .card-hover {
-      transition: all 0.3s ease;
-    }
-
-    .card-hover:hover {
-      transform: translateY(-6px);
-      border-color: #CC1E1E;
-      /* igred */
-    }
-
-    .bg-pattern {
-      background-image:
-        radial-gradient(#1B4F9C 0.5px, transparent 0.5px),
-        radial-gradient(#1B4F9C 0.5px, #fdfdfd 0.5px);
-      background-size: 20px 20px;
-      background-position: 0 0, 10px 10px;
-      opacity: 0.03;
-    }
-
-    @keyframes float {
-
-      0%,
-      100% {
-        transform: translateY(0px);
-      }
-
-      50% {
-        transform: translateY(-8px);
-      }
-    }
-
-    .animate-float {
-      animation: float 3s ease-in-out infinite;
-    }
-
-    .animate-float-delayed {
-      animation: float 3s ease-in-out infinite;
-      animation-delay: 1.5s;
-    }
-  </style>
+  
 
   <section class="recruiters-section overflow-h py-16 !pb-12 sm:py-20 position-relative">
     <div class="container">
@@ -1373,171 +759,7 @@
     </div>
   </section>
 
-  <style>
-    .recruiters-section .recruiters-item .recruiters-logo {
-      position: relative;
-      padding: 0.5rem 8px;
-      width: 100%;
-      display: block;
-      overflow: hidden;
-      -ms-transition: all .4s ease-in-out;
-      -moz-transition: all .4s ease-in-out;
-      -webkit-transition: all .4s ease-in-out;
-      -o-transition: all .4s ease-in-out;
-      transition: all .4s ease-in-out;
-      text-align: center;
-      border-right: 1px solid rgba(0, 0, 0, 0.1);
-      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-    }
-
-    .recruiters-section .recruiters-item:nth-child(5n) .recruiters-logo {
-      border-right: 0px solid var(--bg-yellow);
-    }
-
-    .recruiters-section .recruiters-item .recruiters-logo:last-child {
-      border-bottom: 0px solid var(--bg-yellow);
-    }
-
-    .recruiters-section .recruiters-btn_sec:after {
-      position: absolute;
-      width: 2px;
-      height: 100%;
-      content: "";
-      background-color: #FFF;
-      right: 0;
-      z-index: 1;
-      top: 0;
-    }
-
-    * recruiters section marquee start */ .lm-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 40px 20px;
-    }
-
-    .lm-heading {
-      text-align: center;
-      color: #e74c3c;
-      margin-bottom: 50px;
-      font-size: 2.5rem;
-      font-weight: 600;
-    }
-
-    .lm-marquee-section {
-      margin-bottom: 40px;
-    }
-
-    .lm-marquee-container {
-      position: relative;
-      overflow: hidden;
-      margin-bottom: 30px;
-    }
-
-    /* Edge blur gradients */
-    .lm-marquee-container::before,
-    .lm-marquee-container::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      width: 100px;
-      height: 100%;
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .lm-marquee-container::before {
-      left: 0;
-      background: linear-gradient(to right, #fff 20%, rgba(255, 255, 255, 0));
-    }
-
-    .lm-marquee-container::after {
-      right: 0;
-      background: linear-gradient(to left, #fff 20%, rgba(255, 255, 255, 0));
-    }
-
-    .lm-marquee {
-      display: flex;
-      width: max-content;
-      animation-duration: 30s;
-      animation-timing-function: linear;
-      animation-iteration-count: infinite;
-      position: relative;
-    }
-
-    .lm-marquee-ltr {
-      animation-name: lm-scroll-ltr;
-    }
-
-    .lm-marquee-rtl {
-      animation-name: lm-scroll-rtl;
-    }
-
-    .lm-logo-card {
-      flex: 0 0 auto;
-      width: 200px;
-      height: 100px;
-      margin: 5px 15px;
-      background-color: white;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 15px;
-      transition: transform 0.3s ease;
-    }
-
-    .lm-logo-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
-    }
-
-    .lm-logo-image {
-      max-width: 100%;
-      max-height: 70px;
-      object-fit: contain;
-    }
-
-    @keyframes lm-scroll-ltr {
-      0% {
-        transform: translateX(0);
-      }
-
-      100% {
-        transform: translateX(-50%);
-      }
-    }
-
-    @keyframes lm-scroll-rtl {
-      0% {
-        transform: translateX(-50%);
-      }
-
-      100% {
-        transform: translateX(0);
-      }
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 768px) {
-      .lm-logo-card {
-        width: 150px;
-        height: 80px;
-        margin: 0 10px;
-      }
-
-      .lm-logo-image {
-        max-height: 50px;
-      }
-
-      .lm-marquee-container::before,
-      .lm-marquee-container::after {
-        width: 60px;
-      }
-    }
-
-    /* recruiters section  marquee end */
-  </style>
+  
 
   <!-- marquee start -->
   <script>
@@ -1731,30 +953,7 @@
   </script>
   <!-- marquee end -->
 
-  <style>
-    /* Rank card top bar */
-    .rank-card {
-      position: relative;
-      overflow: hidden;
-      transition: transform .2s, box-shadow .2s, border-color .2s;
-    }
-
-    .rank-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #c0281e, #f5a623);
-    }
-
-    .rank-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 40px rgba(192, 40, 30, 0.12);
-      border-color: #c0281e;
-    }
-  </style>
+  
 
   <section
     class="section-pad bg-[url('./images/rankingBg.jpg')] bg-cover bg-center px-5 sm:px-16 py-[72px] flex flex-col items-center justify-center">
@@ -1802,30 +1001,7 @@
     </div>
   </section>
 
-  <style>
-    /* Rank card top bar */
-    .rank-card {
-      position: relative;
-      overflow: hidden;
-      transition: transform .2s, box-shadow .2s, border-color .2s;
-    }
-
-    .rank-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #c0281e, #f5a623);
-    }
-
-    .rank-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 40px rgba(192, 40, 30, 0.12);
-      border-color: #c0281e;
-    }
-  </style>
+  
 
   <!-- ═══════════════════════════════════════════
        WHY CHOOSE US
@@ -1883,125 +1059,7 @@
     </div>
   </section>
 
-  <style>
-    .ranking-section {
-      background: #fdfdfd;
-      position: relative;
-      overflow: hidden;
-      padding: 60px 0;
-    }
-
-    .ranking-section .widget-title h2 {
-      margin-bottom: 40px;
-      line-height: 1.3;
-      text-align: left;
-    }
-
-    .rank-item {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-      width: 160px;
-      height: 160px;
-      margin: 0 auto;
-    }
-
-    @media (min-width: 640px) {
-      .rank-item {
-        width: 240px;
-        height: 240px;
-      }
-    }
-
-    .ranking-section .crown_ab {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 2;
-      pointer-events: none;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .ranking-section .crown_ab img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .rankingitem,
-    .ranking-content {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .ranking-logo {
-      background: #f0f0f0;
-      border-radius: 50%;
-      width: 110px;
-      height: 110px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      position: relative;
-      z-index: 1;
-    }
-
-    @media (min-width: 640px) {
-      .ranking-logo {
-        width: 165px;
-        height: 165px;
-        padding: 25px;
-      }
-    }
-
-    .ranking-logo img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-    }
-
-    #rank-slider .owl-dots {
-      margin-top: 30px !important;
-      text-align: center;
-    }
-
-    #rank-slider .owl-dot span {
-      background: #e0e0e0 !important;
-      width: 10px !important;
-      height: 10px !important;
-      margin: 5px 6px !important;
-      border-radius: 50% !important;
-      display: inline-block;
-      transition: background 0.3s ease;
-    }
-
-    #rank-slider .owl-dot.active span,
-    #rank-slider .owl-dot:hover span {
-      background: #1B4F9C !important;
-    }
-
-    .position-relative {
-      position: relative !important;
-    }
-
-    .container {
-      width: 100%;
-      padding-right: 15px;
-      padding-left: 15px;
-      margin-right: auto;
-      margin-left: auto;
-      max-width: 1200px;
-    }
-  </style>
+  
 
   <section class="position-relative ranking-section py-8" data-scroll-index='5' id="tieups">
     <div class="container">
@@ -2015,10 +1073,10 @@
           <!-- slider -->
           <div class="owl-carousel owl-theme text-center" id="rank-slider">
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/1.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/1.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2026,10 +1084,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/2.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/2.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2037,10 +1095,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/3.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/3.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2048,10 +1106,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/4.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/4.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2059,10 +1117,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/6.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/6.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2070,10 +1128,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/7.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/7.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2081,10 +1139,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/8.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/8.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2092,10 +1150,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/9.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/9.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2103,10 +1161,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/10.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/10.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2114,10 +1172,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/11.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/11.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2125,10 +1183,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/12.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/12.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2136,10 +1194,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/13.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/13.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2147,10 +1205,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/14.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/14.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2158,10 +1216,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/15.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/15.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2169,10 +1227,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/16.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/16.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2180,10 +1238,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/17.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/17.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2191,10 +1249,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/18.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="168" height="90" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/18.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2202,10 +1260,10 @@
             </div>
 
             <div class="items position-relative rank-item rankbg1 wow fadeInUp">
-              <div class="crown_ab"><img class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
+              <div class="crown_ab"><img width="360" height="360" loading="lazy" decoding="async" class="img-fluid" src="images_webp/crown.webp" alt="" /></div>
               <div class="rankingitem">
                 <div class="ranking-content">
-                  <div class="mb-1 ranking-logo text-center"><img class="img-fluid" src="images_webp/client/20.webp"
+                  <div class="mb-1 ranking-logo text-center"><img width="300" height="132" loading="lazy" decoding="async" class="img-fluid" src="images_webp/client/20.webp"
                       alt="" />
                   </div>
                 </div>
@@ -2223,64 +1281,7 @@
   <!-- ═══════════════════════════════════════════
        TESTIMONIALS
   ═══════════════════════════════════════════ -->
-  <style>
-    .testimonials-slider {
-      width: 100%;
-      overflow: hidden;
-      position: relative;
-      padding: 20px 0;
-    }
-
-    .testimonials-track {
-      display: flex;
-      gap: 20px;
-      width: max-content;
-      animation: scrollTestimonials 40s linear infinite;
-    }
-
-    .testimonials-track:hover {
-      animation-play-state: paused;
-    }
-
-    .testimonial-card-wrapper {
-      width: 350px;
-      /* Fixed width for consistent scrolling */
-      flex-shrink: 0;
-    }
-
-    @keyframes scrollTestimonials {
-      0% {
-        transform: translateX(0);
-      }
-
-      100% {
-        /* Assuming 5 cards, move exactly half the track width for seamless loop */
-        transform: translateX(calc(-50% - 10px));
-      }
-    }
-
-    /* Optional fade edges for smoother entry/exit */
-    .testimonials-slider::before,
-    .testimonials-slider::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      width: 60px;
-      height: 100%;
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .testimonials-slider::before {
-      left: 0;
-      background: linear-gradient(to right, white, transparent);
-    }
-
-    .testimonials-slider::after {
-      right: 0;
-      background: linear-gradient(to left, white, transparent);
-    }
-  </style>
+  
 
   <section id="testimonials" class="py-16 sm:py-20 lg:py-24 bg-white">
     <div class="max-w-7xl mx-auto px-4 lg:px-8">
@@ -2525,319 +1526,7 @@
      FAQ SECTION
 ═══════════════════════════════════════════════ -->
 
-  <style>
-    /* ── base ── */
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Montserrat', sans-serif;
-      background: #f5f5f5;
-    }
-
-    /* ── section wrapper ── */
-    .faq-section {
-      background: linear-gradient(160deg, #f5f5f5 0%, #eef2fb 60%, #f5f5f5 100%);
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* decorative geometry */
-    .faq-section::before {
-      content: '';
-      position: absolute;
-      top: -80px;
-      right: -120px;
-      width: 520px;
-      height: 520px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(27, 79, 156, .07) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .faq-section::after {
-      content: '';
-      position: absolute;
-      bottom: -100px;
-      left: -80px;
-      width: 400px;
-      height: 400px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(204, 30, 30, .05) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    /* ── badge ── */
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(204, 30, 30, .08);
-      border: 1px solid rgba(204, 30, 30, .18);
-      color: #CC1E1E;
-      font-size: .7rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      padding: 5px 14px;
-      border-radius: 99px;
-    }
-
-    .badge-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #CC1E1E;
-    }
-
-    /* ── category tabs ── */
-    .tab-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tab-btn {
-      font-family: 'Montserrat', sans-serif;
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .04em;
-      padding: 8px 20px;
-      border-radius: 99px;
-      border: 1.5px solid #d0d8ec;
-      background: #fff;
-      color: #1B4F9C;
-      cursor: pointer;
-      transition: all .22s ease;
-    }
-
-    .tab-btn:hover {
-      border-color: #1B4F9C;
-      background: rgba(27, 79, 156, .05);
-    }
-
-    .tab-btn.active {
-      background: #1B4F9C;
-      border-color: #1B4F9C;
-      color: #fff;
-      box-shadow: 0 4px 16px rgba(27, 79, 156, .28);
-    }
-
-    /* ── accordion card ── */
-    .faq-card {
-      background: #fff;
-      border: 1.5px solid rgba(27, 79, 156, .1);
-      border-radius: 14px;
-      overflow: hidden;
-      transition: box-shadow .25s ease, border-color .25s ease;
-    }
-
-    .faq-card:hover {
-      box-shadow: 0 8px 32px rgba(27, 79, 156, .1);
-      border-color: rgba(27, 79, 156, .2);
-    }
-
-    .faq-card.open {
-      border-color: rgba(27, 79, 156, .35);
-      box-shadow: 0 10px 40px rgba(27, 79, 156, .13);
-    }
-
-    /* ── question row ── */
-    .faq-trigger {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      padding: 22px 24px;
-      background: none;
-      border: none;
-      cursor: pointer;
-      text-align: left;
-    }
-
-    .faq-icon-box {
-      flex-shrink: 0;
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, #1B4F9C, #3367c0);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: .9rem;
-      transition: background .25s;
-    }
-
-    .faq-card.open .faq-icon-box {
-      background: linear-gradient(135deg, #CC1E1E, #e03030);
-    }
-
-    .faq-question {
-      flex: 1;
-      font-family: 'Montserrat', sans-serif;
-      font-size: .95rem;
-      font-weight: 700;
-      color: #091f4a;
-      line-height: 1.45;
-    }
-
-    .faq-chevron {
-      flex-shrink: 0;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      border: 1.5px solid #d0d8ec;
-      background: #f5f7fc;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: transform .3s ease, background .25s, border-color .25s;
-    }
-
-    .faq-card.open .faq-chevron {
-      transform: rotate(180deg);
-      background: #CC1E1E;
-      border-color: #CC1E1E;
-    }
-
-    .faq-card.open .faq-chevron svg {
-      stroke: #fff;
-    }
-
-    /* ── answer panel ── */
-    .faq-body {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height .38s cubic-bezier(.4, 0, .2, 1), padding .38s ease;
-    }
-
-    .faq-card.open .faq-body {
-      max-height: 480px;
-    }
-
-    .faq-body-inner {
-      padding: 0 24px 24px 76px;
-    }
-
-    .faq-answer {
-      font-size: .88rem;
-      color: #555;
-      line-height: 1.75;
-    }
-
-    .faq-divider {
-      height: 1px;
-      background: rgba(27, 79, 156, .07);
-      margin: 0 24px;
-    }
-
-    /* ── highlight link ── */
-    .faq-answer a {
-      color: #CC1E1E;
-      font-weight: 600;
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
-
-    /* ── CTA banner ── */
-    .cta-banner {
-      background: linear-gradient(110deg, #091f4a 0%, #0f3370 60%, #1B4F9C 100%);
-      border-radius: 18px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .cta-banner::before {
-      content: '';
-      position: absolute;
-      top: -40px;
-      right: -60px;
-      width: 260px;
-      height: 260px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, .04);
-      pointer-events: none;
-    }
-
-    .cta-banner::after {
-      content: '';
-      position: absolute;
-      bottom: -30px;
-      left: 30%;
-      width: 180px;
-      height: 180px;
-      border-radius: 50%;
-      background: rgba(204, 30, 30, .12);
-      pointer-events: none;
-    }
-
-    /* ── reveal ── */
-    .reveal {
-      opacity: 0;
-      transform: translateY(22px);
-      transition: opacity .55s ease, transform .55s ease;
-    }
-
-    .reveal.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .reveal-delay-1 {
-      transition-delay: 80ms;
-    }
-
-    .reveal-delay-2 {
-      transition-delay: 160ms;
-    }
-
-    .reveal-delay-3 {
-      transition-delay: 240ms;
-    }
-
-    .reveal-delay-4 {
-      transition-delay: 320ms;
-    }
-
-    .reveal-delay-5 {
-      transition-delay: 400ms;
-    }
-
-    /* ── count badge ── */
-    .num-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 20px;
-      height: 20px;
-      border-radius: 99px;
-      background: rgba(255, 255, 255, .2);
-      font-size: .65rem;
-      font-weight: 700;
-      padding: 0 6px;
-      margin-left: 6px;
-    }
-
-    .tab-btn.active .num-badge {
-      background: rgba(255, 255, 255, .25);
-    }
-
-    .tab-btn:not(.active) .num-badge {
-      background: rgba(27, 79, 156, .1);
-      color: #1B4F9C;
-    }
-
-    /* progress bar at top of section */
-    .section-bar {
-      height: 3px;
-      background: linear-gradient(90deg, #CC1E1E 0%, #F0B429 50%, #1B4F9C 100%);
-    }
-  </style>
+  
   <section class="faq-section py-20 px-4">
     <div class="section-bar absolute top-0 left-0 right-0"></div>
 
@@ -3130,10 +1819,10 @@
   </script>
 
   <!-- Owl Carousel JS -->
-  <script src="css/carousel/owl.carousel.min.js"></script>
-  <script src="js/custom.js"></script>
+  <script src="css/carousel/owl.carousel.min.js" defer></script>
+  <script src="js/custom.js" defer></script>
   <!-- State → City dropdown -->
-  <script src="js/form/state_api.js"></script>
+  <script src="js/form/state_api.js" defer></script>
   <script>
     var s = document.createElement("script");
     s.type = "text/javascript";
