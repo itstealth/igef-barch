@@ -6,25 +6,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Indo Global College of Architecture – Top B.Arch College in Chandigarh | NATA</title>
   <!-- Preloads for LCP and Fonts -->
-  <link rel="preload" href="https://images.unsplash.com/photo-1562774053-701939374585?w=1600&q=80&auto=format&fit=crop" as="image" />
+  <link rel="preload" href="images_webp/Architecture.webp" as="image" fetchpriority="high" />
 
   <meta name="description"
     content="Launch your design career at Indo Global College of Architecture. Leading B.Arch college near Chandigarh. CoA approved 5-year Architecture course. Admissions open." />
   <link rel="icon" type="image/png" href="https://indoglobalcollege.in/architecture-barch-comp/images/favicon.ico" />
   <!-- Tailwind CSS CDN -->
   <link rel="stylesheet" href="css/tailwind.min.css" />
-  <!-- Google Tag Manager -->
-  <script>(function (w, d, s, l, i) {
-      w[l] = w[l] || []; w[l].push({
-        'gtm.start':
-          new Date().getTime(), event: 'gtm.js'
-      }); var f = d.getElementsByTagName(s)[0],
-        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-W7BCFDX');</script>
-  <!-- End Google Tag Manager -->
+  <!-- Google Tag Manager deferred to footer for performance -->
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Merriweather:wght@700;900&display=swap"
     rel="stylesheet" />
@@ -55,9 +48,9 @@
       <div class="flex items-center justify-between h-auto lg:h-auto py-2">
         <!-- Logo -->
         <a href="#" class="flex items-center gap-4 sm:gap-5 shrink-0">
-          <img width="3174" height="867" loading="lazy" decoding="async" src="images/logo_bold.webp" alt="Indo Global Group of Colleges"
+          <img width="3174" height="867" fetchpriority="high" src="images/logo_bold.webp" alt="Indo Global Group of Colleges"
             class="h-12 sm:h-16 w-auto object-contain" />
-          <img width="120" height="113" loading="lazy" decoding="async" src="images/24-Years-Logo.png" alt="24 Years of Excellence" class="h-14 w-full object-contain" />
+          <img width="120" height="113" fetchpriority="high" src="images/24-Years-Logo.png" alt="24 Years of Excellence" class="h-14 w-full object-contain" />
           <div class="leading-tight">
           </div>
         </a>
@@ -231,7 +224,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 xl:gap-20 items-center">
         <!-- Image Block -->
         <div class="reveal relative">
-          <img width="993" height="915" loading="lazy" decoding="async" src="images/about-igef.png" alt="About Indo Global Education Foundation"
+          <img width="993" height="915" loading="lazy" decoding="async" src="images_webp/about-igef.webp" alt="About Indo Global Education Foundation"
             class="rounded-xl h-72 sm:h-96 lg:h-auto w-full object-cover" />
           <!-- Year Badge -->
           <div
@@ -1824,11 +1817,37 @@
   <!-- State → City dropdown -->
   <script src="js/form/state_api.js" defer></script>
   <script>
-    var s = document.createElement("script");
-    s.type = "text/javascript";
-    s.async = true;
-    s.src = "https://widgets.nopaperforms.com/emwgts.js";
-    document.body.appendChild(s);
+    // Delay non-critical scripts (GTM, nopaperforms) until user interaction or timeout to improve TBT
+    function loadDeferredScripts() {
+      if (window.deferredScriptsLoaded) return;
+      window.deferredScriptsLoaded = true;
+
+      // 1. Load Google Tag Manager
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-W7BCFDX');
+
+      // 2. Load Nopaperforms Widget
+      var s = document.createElement("script");
+      s.type = "text/javascript";
+      s.async = true;
+      s.src = "https://widgets.nopaperforms.com/emwgts.js";
+      document.body.appendChild(s);
+
+      // Clean up event listeners
+      ['scroll', 'mousemove', 'touchstart', 'click', 'keydown'].forEach(evt => 
+        window.removeEventListener(evt, loadDeferredScripts, {passive: true})
+      );
+    }
+
+    // Trigger on interaction
+    ['scroll', 'mousemove', 'touchstart', 'click', 'keydown'].forEach(evt => 
+      window.addEventListener(evt, loadDeferredScripts, {passive: true, once: true})
+    );
+    // Fallback trigger after 3500ms
+    setTimeout(loadDeferredScripts, 3500);
   </script>
 
 <div style="background:#1a1a1a;color:#cccccc;text-align:center;padding:14px 20px;font-size:13px;font-family:Arial,sans-serif;letter-spacing:0.3px;">
